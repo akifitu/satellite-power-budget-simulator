@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "satellite-power-budget-simulator"
+version = "0.1.0"
+description = "Portfolio-ready satellite power budget simulator for systems engineering with SOC analysis and static review artifacts."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.9"
+authors = [
+  { name = "Akif" }
+]
+keywords = [
+  "systems-engineering",
+  "satellite",
+  "power-budget",
+  "simulation",
+  "portfolio"
+]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent"
+]
+
+[project.scripts]
+sat-power-sim = "power_budget_simulator.cli:run"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+

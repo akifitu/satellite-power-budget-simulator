@@ -1,0 +1,48 @@
+[
+  {
+    "id": "SUB-OBC",
+    "name": "On-Board Computer",
+    "modes": {
+      "standby": 12.0,
+      "active": 18.0
+    }
+  },
+  {
+    "id": "SUB-ADCS",
+    "name": "ADCS",
+    "modes": {
+      "safe": 10.0,
+      "cruise": 16.0,
+      "slew": 24.0
+    }
+  },
+  {
+    "id": "SUB-PAYLOAD",
+    "name": "Payload Camera",
+    "modes": {
+      "off": 0.0,
+      "idle": 8.0,
+      "survey": 52.0,
+      "calibration": 65.0
+    }
+  },
+  {
+    "id": "SUB-RADIO",
+    "name": "Communications Radio",
+    "modes": {
+      "safe": 5.0,
+      "idle": 6.0,
+      "downlink": 28.0
+    }
+  },
+  {
+    "id": "SUB-THERMAL",
+    "name": "Thermal Control",
+    "modes": {
+      "safe": 12.0,
+      "nominal": 10.0,
+      "cold": 22.0
+    }
+  }
+]
+

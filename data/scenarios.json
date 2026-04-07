@@ -1,0 +1,229 @@
+[
+  {
+    "id": "baseline_nominal",
+    "name": "Baseline Nominal Imaging",
+    "orbit_period_min": 96,
+    "eclipse_duration_min": 35,
+    "orbit_count": 3,
+    "time_step_min": 1,
+    "solar_input_w": 92.0,
+    "sunlight_segments": [
+      {
+        "name": "acquisition",
+        "duration_min": 8,
+        "modes": {
+          "SUB-OBC": "active",
+          "SUB-ADCS": "slew",
+          "SUB-PAYLOAD": "idle",
+          "SUB-RADIO": "idle",
+          "SUB-THERMAL": "nominal"
+        }
+      },
+      {
+        "name": "survey",
+        "duration_min": 22,
+        "modes": {
+          "SUB-OBC": "active",
+          "SUB-ADCS": "cruise",
+          "SUB-PAYLOAD": "survey",
+          "SUB-RADIO": "idle",
+          "SUB-THERMAL": "nominal"
+        }
+      },
+      {
+        "name": "housekeeping",
+        "duration_min": 16,
+        "modes": {
+          "SUB-OBC": "standby",
+          "SUB-ADCS": "cruise",
+          "SUB-PAYLOAD": "idle",
+          "SUB-RADIO": "idle",
+          "SUB-THERMAL": "nominal"
+        }
+      },
+      {
+        "name": "downlink",
+        "duration_min": 15,
+        "modes": {
+          "SUB-OBC": "active",
+          "SUB-ADCS": "cruise",
+          "SUB-PAYLOAD": "off",
+          "SUB-RADIO": "downlink",
+          "SUB-THERMAL": "nominal"
+        }
+      }
+    ],
+    "eclipse_segments": [
+      {
+        "name": "eclipse_cruise",
+        "duration_min": 20,
+        "modes": {
+          "SUB-OBC": "standby",
+          "SUB-ADCS": "cruise",
+          "SUB-PAYLOAD": "off",
+          "SUB-RADIO": "idle",
+          "SUB-THERMAL": "cold"
+        }
+      },
+      {
+        "name": "eclipse_quiet",
+        "duration_min": 15,
+        "modes": {
+          "SUB-OBC": "standby",
+          "SUB-ADCS": "safe",
+          "SUB-PAYLOAD": "off",
+          "SUB-RADIO": "idle",
+          "SUB-THERMAL": "cold"
+        }
+      }
+    ]
+  },
+  {
+    "id": "payload_intensive",
+    "name": "Payload Intensive Campaign",
+    "orbit_period_min": 96,
+    "eclipse_duration_min": 35,
+    "orbit_count": 3,
+    "time_step_min": 1,
+    "solar_input_w": 104.0,
+    "sunlight_segments": [
+      {
+        "name": "fast_acquisition",
+        "duration_min": 6,
+        "modes": {
+          "SUB-OBC": "active",
+          "SUB-ADCS": "slew",
+          "SUB-PAYLOAD": "idle",
+          "SUB-RADIO": "idle",
+          "SUB-THERMAL": "nominal"
+        }
+      },
+      {
+        "name": "extended_survey",
+        "duration_min": 28,
+        "modes": {
+          "SUB-OBC": "active",
+          "SUB-ADCS": "cruise",
+          "SUB-PAYLOAD": "survey",
+          "SUB-RADIO": "idle",
+          "SUB-THERMAL": "nominal"
+        }
+      },
+      {
+        "name": "calibration_window",
+        "duration_min": 10,
+        "modes": {
+          "SUB-OBC": "active",
+          "SUB-ADCS": "slew",
+          "SUB-PAYLOAD": "calibration",
+          "SUB-RADIO": "idle",
+          "SUB-THERMAL": "nominal"
+        }
+      },
+      {
+        "name": "high_rate_downlink",
+        "duration_min": 17,
+        "modes": {
+          "SUB-OBC": "active",
+          "SUB-ADCS": "cruise",
+          "SUB-PAYLOAD": "off",
+          "SUB-RADIO": "downlink",
+          "SUB-THERMAL": "nominal"
+        }
+      }
+    ],
+    "eclipse_segments": [
+      {
+        "name": "eclipse_cruise",
+        "duration_min": 25,
+        "modes": {
+          "SUB-OBC": "standby",
+          "SUB-ADCS": "cruise",
+          "SUB-PAYLOAD": "off",
+          "SUB-RADIO": "idle",
+          "SUB-THERMAL": "cold"
+        }
+      },
+      {
+        "name": "eclipse_quiet",
+        "duration_min": 10,
+        "modes": {
+          "SUB-OBC": "standby",
+          "SUB-ADCS": "safe",
+          "SUB-PAYLOAD": "off",
+          "SUB-RADIO": "idle",
+          "SUB-THERMAL": "cold"
+        }
+      }
+    ]
+  },
+  {
+    "id": "safe_mode_recovery",
+    "name": "Safe-Mode Recovery",
+    "orbit_period_min": 96,
+    "eclipse_duration_min": 38,
+    "orbit_count": 4,
+    "time_step_min": 1,
+    "solar_input_w": 82.0,
+    "sunlight_segments": [
+      {
+        "name": "safe_sunpoint",
+        "duration_min": 18,
+        "modes": {
+          "SUB-OBC": "standby",
+          "SUB-ADCS": "safe",
+          "SUB-PAYLOAD": "off",
+          "SUB-RADIO": "safe",
+          "SUB-THERMAL": "safe"
+        }
+      },
+      {
+        "name": "recovery_checks",
+        "duration_min": 12,
+        "modes": {
+          "SUB-OBC": "active",
+          "SUB-ADCS": "cruise",
+          "SUB-PAYLOAD": "idle",
+          "SUB-RADIO": "idle",
+          "SUB-THERMAL": "nominal"
+        }
+      },
+      {
+        "name": "low_rate_downlink",
+        "duration_min": 28,
+        "modes": {
+          "SUB-OBC": "active",
+          "SUB-ADCS": "cruise",
+          "SUB-PAYLOAD": "off",
+          "SUB-RADIO": "downlink",
+          "SUB-THERMAL": "nominal"
+        }
+      }
+    ],
+    "eclipse_segments": [
+      {
+        "name": "safe_eclipse",
+        "duration_min": 25,
+        "modes": {
+          "SUB-OBC": "standby",
+          "SUB-ADCS": "safe",
+          "SUB-PAYLOAD": "off",
+          "SUB-RADIO": "safe",
+          "SUB-THERMAL": "safe"
+        }
+      },
+      {
+        "name": "cold_monitoring",
+        "duration_min": 13,
+        "modes": {
+          "SUB-OBC": "standby",
+          "SUB-ADCS": "cruise",
+          "SUB-PAYLOAD": "off",
+          "SUB-RADIO": "safe",
+          "SUB-THERMAL": "cold"
+        }
+      }
+    ]
+  }
+]
+

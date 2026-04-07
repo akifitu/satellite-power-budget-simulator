@@ -1,0 +1,9 @@
+{
+  "satellite_name": "Aurora-3U Disaster Imaging CubeSat",
+  "battery_capacity_wh": 160.0,
+  "initial_soc_percent": 90.0,
+  "minimum_soc_percent": 30.0,
+  "charge_efficiency": 0.92,
+  "discharge_efficiency": 0.94
+}
+

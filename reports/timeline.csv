@@ -1,0 +1,961 @@
+scenario_id,scenario_name,time_min,orbit,phase,segment,generation_w,load_w,net_power_w,battery_wh,soc_percent
+baseline_nominal,Baseline Nominal Imaging,0,1,sunlight,acquisition,92.0,66.0,26.0,144.40,90.25
+baseline_nominal,Baseline Nominal Imaging,1,1,sunlight,acquisition,92.0,66.0,26.0,144.80,90.50
+baseline_nominal,Baseline Nominal Imaging,2,1,sunlight,acquisition,92.0,66.0,26.0,145.20,90.75
+baseline_nominal,Baseline Nominal Imaging,3,1,sunlight,acquisition,92.0,66.0,26.0,145.59,91.00
+baseline_nominal,Baseline Nominal Imaging,4,1,sunlight,acquisition,92.0,66.0,26.0,145.99,91.25
+baseline_nominal,Baseline Nominal Imaging,5,1,sunlight,acquisition,92.0,66.0,26.0,146.39,91.49
+baseline_nominal,Baseline Nominal Imaging,6,1,sunlight,acquisition,92.0,66.0,26.0,146.79,91.74
+baseline_nominal,Baseline Nominal Imaging,7,1,sunlight,acquisition,92.0,66.0,26.0,147.19,91.99
+baseline_nominal,Baseline Nominal Imaging,8,1,sunlight,survey,92.0,102.0,-10.0,147.01,91.88
+baseline_nominal,Baseline Nominal Imaging,9,1,sunlight,survey,92.0,102.0,-10.0,146.83,91.77
+baseline_nominal,Baseline Nominal Imaging,10,1,sunlight,survey,92.0,102.0,-10.0,146.66,91.66
+baseline_nominal,Baseline Nominal Imaging,11,1,sunlight,survey,92.0,102.0,-10.0,146.48,91.55
+baseline_nominal,Baseline Nominal Imaging,12,1,sunlight,survey,92.0,102.0,-10.0,146.30,91.44
+baseline_nominal,Baseline Nominal Imaging,13,1,sunlight,survey,92.0,102.0,-10.0,146.13,91.33
+baseline_nominal,Baseline Nominal Imaging,14,1,sunlight,survey,92.0,102.0,-10.0,145.95,91.22
+baseline_nominal,Baseline Nominal Imaging,15,1,sunlight,survey,92.0,102.0,-10.0,145.77,91.11
+baseline_nominal,Baseline Nominal Imaging,16,1,sunlight,survey,92.0,102.0,-10.0,145.59,91.00
+baseline_nominal,Baseline Nominal Imaging,17,1,sunlight,survey,92.0,102.0,-10.0,145.42,90.89
+baseline_nominal,Baseline Nominal Imaging,18,1,sunlight,survey,92.0,102.0,-10.0,145.24,90.77
+baseline_nominal,Baseline Nominal Imaging,19,1,sunlight,survey,92.0,102.0,-10.0,145.06,90.66
+baseline_nominal,Baseline Nominal Imaging,20,1,sunlight,survey,92.0,102.0,-10.0,144.88,90.55
+baseline_nominal,Baseline Nominal Imaging,21,1,sunlight,survey,92.0,102.0,-10.0,144.71,90.44
+baseline_nominal,Baseline Nominal Imaging,22,1,sunlight,survey,92.0,102.0,-10.0,144.53,90.33
+baseline_nominal,Baseline Nominal Imaging,23,1,sunlight,survey,92.0,102.0,-10.0,144.35,90.22
+baseline_nominal,Baseline Nominal Imaging,24,1,sunlight,survey,92.0,102.0,-10.0,144.18,90.11
+baseline_nominal,Baseline Nominal Imaging,25,1,sunlight,survey,92.0,102.0,-10.0,144.00,90.00
+baseline_nominal,Baseline Nominal Imaging,26,1,sunlight,survey,92.0,102.0,-10.0,143.82,89.89
+baseline_nominal,Baseline Nominal Imaging,27,1,sunlight,survey,92.0,102.0,-10.0,143.64,89.78
+baseline_nominal,Baseline Nominal Imaging,28,1,sunlight,survey,92.0,102.0,-10.0,143.47,89.67
+baseline_nominal,Baseline Nominal Imaging,29,1,sunlight,survey,92.0,102.0,-10.0,143.29,89.56
+baseline_nominal,Baseline Nominal Imaging,30,1,sunlight,housekeeping,92.0,52.0,40.0,143.90,89.94
+baseline_nominal,Baseline Nominal Imaging,31,1,sunlight,housekeeping,92.0,52.0,40.0,144.52,90.32
+baseline_nominal,Baseline Nominal Imaging,32,1,sunlight,housekeeping,92.0,52.0,40.0,145.13,90.71
+baseline_nominal,Baseline Nominal Imaging,33,1,sunlight,housekeeping,92.0,52.0,40.0,145.74,91.09
+baseline_nominal,Baseline Nominal Imaging,34,1,sunlight,housekeeping,92.0,52.0,40.0,146.36,91.47
+baseline_nominal,Baseline Nominal Imaging,35,1,sunlight,housekeeping,92.0,52.0,40.0,146.97,91.86
+baseline_nominal,Baseline Nominal Imaging,36,1,sunlight,housekeeping,92.0,52.0,40.0,147.58,92.24
+baseline_nominal,Baseline Nominal Imaging,37,1,sunlight,housekeeping,92.0,52.0,40.0,148.20,92.62
+baseline_nominal,Baseline Nominal Imaging,38,1,sunlight,housekeeping,92.0,52.0,40.0,148.81,93.01
+baseline_nominal,Baseline Nominal Imaging,39,1,sunlight,housekeeping,92.0,52.0,40.0,149.42,93.39
+baseline_nominal,Baseline Nominal Imaging,40,1,sunlight,housekeeping,92.0,52.0,40.0,150.04,93.77
+baseline_nominal,Baseline Nominal Imaging,41,1,sunlight,housekeeping,92.0,52.0,40.0,150.65,94.16
+baseline_nominal,Baseline Nominal Imaging,42,1,sunlight,housekeeping,92.0,52.0,40.0,151.26,94.54
+baseline_nominal,Baseline Nominal Imaging,43,1,sunlight,housekeeping,92.0,52.0,40.0,151.88,94.92
+baseline_nominal,Baseline Nominal Imaging,44,1,sunlight,housekeeping,92.0,52.0,40.0,152.49,95.31
+baseline_nominal,Baseline Nominal Imaging,45,1,sunlight,housekeeping,92.0,52.0,40.0,153.10,95.69
+baseline_nominal,Baseline Nominal Imaging,46,1,sunlight,downlink,92.0,72.0,20.0,153.41,95.88
+baseline_nominal,Baseline Nominal Imaging,47,1,sunlight,downlink,92.0,72.0,20.0,153.72,96.07
+baseline_nominal,Baseline Nominal Imaging,48,1,sunlight,downlink,92.0,72.0,20.0,154.02,96.26
+baseline_nominal,Baseline Nominal Imaging,49,1,sunlight,downlink,92.0,72.0,20.0,154.33,96.46
+baseline_nominal,Baseline Nominal Imaging,50,1,sunlight,downlink,92.0,72.0,20.0,154.64,96.65
+baseline_nominal,Baseline Nominal Imaging,51,1,sunlight,downlink,92.0,72.0,20.0,154.94,96.84
+baseline_nominal,Baseline Nominal Imaging,52,1,sunlight,downlink,92.0,72.0,20.0,155.25,97.03
+baseline_nominal,Baseline Nominal Imaging,53,1,sunlight,downlink,92.0,72.0,20.0,155.56,97.22
+baseline_nominal,Baseline Nominal Imaging,54,1,sunlight,downlink,92.0,72.0,20.0,155.86,97.41
+baseline_nominal,Baseline Nominal Imaging,55,1,sunlight,downlink,92.0,72.0,20.0,156.17,97.61
+baseline_nominal,Baseline Nominal Imaging,56,1,sunlight,downlink,92.0,72.0,20.0,156.48,97.80
+baseline_nominal,Baseline Nominal Imaging,57,1,sunlight,downlink,92.0,72.0,20.0,156.78,97.99
+baseline_nominal,Baseline Nominal Imaging,58,1,sunlight,downlink,92.0,72.0,20.0,157.09,98.18
+baseline_nominal,Baseline Nominal Imaging,59,1,sunlight,downlink,92.0,72.0,20.0,157.40,98.37
+baseline_nominal,Baseline Nominal Imaging,60,1,sunlight,downlink,92.0,72.0,20.0,157.70,98.56
+baseline_nominal,Baseline Nominal Imaging,61,1,eclipse,eclipse_cruise,0.0,56.0,-56.0,156.71,97.94
+baseline_nominal,Baseline Nominal Imaging,62,1,eclipse,eclipse_cruise,0.0,56.0,-56.0,155.72,97.32
+baseline_nominal,Baseline Nominal Imaging,63,1,eclipse,eclipse_cruise,0.0,56.0,-56.0,154.72,96.70
+baseline_nominal,Baseline Nominal Imaging,64,1,eclipse,eclipse_cruise,0.0,56.0,-56.0,153.73,96.08
+baseline_nominal,Baseline Nominal Imaging,65,1,eclipse,eclipse_cruise,0.0,56.0,-56.0,152.74,95.46
+baseline_nominal,Baseline Nominal Imaging,66,1,eclipse,eclipse_cruise,0.0,56.0,-56.0,151.74,94.84
+baseline_nominal,Baseline Nominal Imaging,67,1,eclipse,eclipse_cruise,0.0,56.0,-56.0,150.75,94.22
+baseline_nominal,Baseline Nominal Imaging,68,1,eclipse,eclipse_cruise,0.0,56.0,-56.0,149.76,93.60
+baseline_nominal,Baseline Nominal Imaging,69,1,eclipse,eclipse_cruise,0.0,56.0,-56.0,148.77,92.98
+baseline_nominal,Baseline Nominal Imaging,70,1,eclipse,eclipse_cruise,0.0,56.0,-56.0,147.77,92.36
+baseline_nominal,Baseline Nominal Imaging,71,1,eclipse,eclipse_cruise,0.0,56.0,-56.0,146.78,91.74
+baseline_nominal,Baseline Nominal Imaging,72,1,eclipse,eclipse_cruise,0.0,56.0,-56.0,145.79,91.12
+baseline_nominal,Baseline Nominal Imaging,73,1,eclipse,eclipse_cruise,0.0,56.0,-56.0,144.79,90.50
+baseline_nominal,Baseline Nominal Imaging,74,1,eclipse,eclipse_cruise,0.0,56.0,-56.0,143.80,89.88
+baseline_nominal,Baseline Nominal Imaging,75,1,eclipse,eclipse_cruise,0.0,56.0,-56.0,142.81,89.26
+baseline_nominal,Baseline Nominal Imaging,76,1,eclipse,eclipse_cruise,0.0,56.0,-56.0,141.82,88.63
+baseline_nominal,Baseline Nominal Imaging,77,1,eclipse,eclipse_cruise,0.0,56.0,-56.0,140.82,88.01
+baseline_nominal,Baseline Nominal Imaging,78,1,eclipse,eclipse_cruise,0.0,56.0,-56.0,139.83,87.39
+baseline_nominal,Baseline Nominal Imaging,79,1,eclipse,eclipse_cruise,0.0,56.0,-56.0,138.84,86.77
+baseline_nominal,Baseline Nominal Imaging,80,1,eclipse,eclipse_cruise,0.0,56.0,-56.0,137.84,86.15
+baseline_nominal,Baseline Nominal Imaging,81,1,eclipse,eclipse_quiet,0.0,50.0,-50.0,136.96,85.60
+baseline_nominal,Baseline Nominal Imaging,82,1,eclipse,eclipse_quiet,0.0,50.0,-50.0,136.07,85.04
+baseline_nominal,Baseline Nominal Imaging,83,1,eclipse,eclipse_quiet,0.0,50.0,-50.0,135.18,84.49
+baseline_nominal,Baseline Nominal Imaging,84,1,eclipse,eclipse_quiet,0.0,50.0,-50.0,134.30,83.94
+baseline_nominal,Baseline Nominal Imaging,85,1,eclipse,eclipse_quiet,0.0,50.0,-50.0,133.41,83.38
+baseline_nominal,Baseline Nominal Imaging,86,1,eclipse,eclipse_quiet,0.0,50.0,-50.0,132.52,82.83
+baseline_nominal,Baseline Nominal Imaging,87,1,eclipse,eclipse_quiet,0.0,50.0,-50.0,131.64,82.27
+baseline_nominal,Baseline Nominal Imaging,88,1,eclipse,eclipse_quiet,0.0,50.0,-50.0,130.75,81.72
+baseline_nominal,Baseline Nominal Imaging,89,1,eclipse,eclipse_quiet,0.0,50.0,-50.0,129.87,81.17
+baseline_nominal,Baseline Nominal Imaging,90,1,eclipse,eclipse_quiet,0.0,50.0,-50.0,128.98,80.61
+baseline_nominal,Baseline Nominal Imaging,91,1,eclipse,eclipse_quiet,0.0,50.0,-50.0,128.09,80.06
+baseline_nominal,Baseline Nominal Imaging,92,1,eclipse,eclipse_quiet,0.0,50.0,-50.0,127.21,79.50
+baseline_nominal,Baseline Nominal Imaging,93,1,eclipse,eclipse_quiet,0.0,50.0,-50.0,126.32,78.95
+baseline_nominal,Baseline Nominal Imaging,94,1,eclipse,eclipse_quiet,0.0,50.0,-50.0,125.43,78.40
+baseline_nominal,Baseline Nominal Imaging,95,1,eclipse,eclipse_quiet,0.0,50.0,-50.0,124.55,77.84
+baseline_nominal,Baseline Nominal Imaging,96,2,sunlight,acquisition,92.0,66.0,26.0,124.94,78.09
+baseline_nominal,Baseline Nominal Imaging,97,2,sunlight,acquisition,92.0,66.0,26.0,125.34,78.34
+baseline_nominal,Baseline Nominal Imaging,98,2,sunlight,acquisition,92.0,66.0,26.0,125.74,78.59
+baseline_nominal,Baseline Nominal Imaging,99,2,sunlight,acquisition,92.0,66.0,26.0,126.14,78.84
+baseline_nominal,Baseline Nominal Imaging,100,2,sunlight,acquisition,92.0,66.0,26.0,126.54,79.09
+baseline_nominal,Baseline Nominal Imaging,101,2,sunlight,acquisition,92.0,66.0,26.0,126.94,79.34
+baseline_nominal,Baseline Nominal Imaging,102,2,sunlight,acquisition,92.0,66.0,26.0,127.34,79.59
+baseline_nominal,Baseline Nominal Imaging,103,2,sunlight,acquisition,92.0,66.0,26.0,127.74,79.83
+baseline_nominal,Baseline Nominal Imaging,104,2,sunlight,survey,92.0,102.0,-10.0,127.56,79.72
+baseline_nominal,Baseline Nominal Imaging,105,2,sunlight,survey,92.0,102.0,-10.0,127.38,79.61
+baseline_nominal,Baseline Nominal Imaging,106,2,sunlight,survey,92.0,102.0,-10.0,127.20,79.50
+baseline_nominal,Baseline Nominal Imaging,107,2,sunlight,survey,92.0,102.0,-10.0,127.03,79.39
+baseline_nominal,Baseline Nominal Imaging,108,2,sunlight,survey,92.0,102.0,-10.0,126.85,79.28
+baseline_nominal,Baseline Nominal Imaging,109,2,sunlight,survey,92.0,102.0,-10.0,126.67,79.17
+baseline_nominal,Baseline Nominal Imaging,110,2,sunlight,survey,92.0,102.0,-10.0,126.49,79.06
+baseline_nominal,Baseline Nominal Imaging,111,2,sunlight,survey,92.0,102.0,-10.0,126.32,78.95
+baseline_nominal,Baseline Nominal Imaging,112,2,sunlight,survey,92.0,102.0,-10.0,126.14,78.84
+baseline_nominal,Baseline Nominal Imaging,113,2,sunlight,survey,92.0,102.0,-10.0,125.96,78.73
+baseline_nominal,Baseline Nominal Imaging,114,2,sunlight,survey,92.0,102.0,-10.0,125.78,78.62
+baseline_nominal,Baseline Nominal Imaging,115,2,sunlight,survey,92.0,102.0,-10.0,125.61,78.50
+baseline_nominal,Baseline Nominal Imaging,116,2,sunlight,survey,92.0,102.0,-10.0,125.43,78.39
+baseline_nominal,Baseline Nominal Imaging,117,2,sunlight,survey,92.0,102.0,-10.0,125.25,78.28
+baseline_nominal,Baseline Nominal Imaging,118,2,sunlight,survey,92.0,102.0,-10.0,125.08,78.17
+baseline_nominal,Baseline Nominal Imaging,119,2,sunlight,survey,92.0,102.0,-10.0,124.90,78.06
+baseline_nominal,Baseline Nominal Imaging,120,2,sunlight,survey,92.0,102.0,-10.0,124.72,77.95
+baseline_nominal,Baseline Nominal Imaging,121,2,sunlight,survey,92.0,102.0,-10.0,124.54,77.84
+baseline_nominal,Baseline Nominal Imaging,122,2,sunlight,survey,92.0,102.0,-10.0,124.37,77.73
+baseline_nominal,Baseline Nominal Imaging,123,2,sunlight,survey,92.0,102.0,-10.0,124.19,77.62
+baseline_nominal,Baseline Nominal Imaging,124,2,sunlight,survey,92.0,102.0,-10.0,124.01,77.51
+baseline_nominal,Baseline Nominal Imaging,125,2,sunlight,survey,92.0,102.0,-10.0,123.83,77.40
+baseline_nominal,Baseline Nominal Imaging,126,2,sunlight,housekeeping,92.0,52.0,40.0,124.45,77.78
+baseline_nominal,Baseline Nominal Imaging,127,2,sunlight,housekeeping,92.0,52.0,40.0,125.06,78.16
+baseline_nominal,Baseline Nominal Imaging,128,2,sunlight,housekeeping,92.0,52.0,40.0,125.67,78.55
+baseline_nominal,Baseline Nominal Imaging,129,2,sunlight,housekeeping,92.0,52.0,40.0,126.29,78.93
+baseline_nominal,Baseline Nominal Imaging,130,2,sunlight,housekeeping,92.0,52.0,40.0,126.90,79.31
+baseline_nominal,Baseline Nominal Imaging,131,2,sunlight,housekeeping,92.0,52.0,40.0,127.51,79.70
+baseline_nominal,Baseline Nominal Imaging,132,2,sunlight,housekeeping,92.0,52.0,40.0,128.13,80.08
+baseline_nominal,Baseline Nominal Imaging,133,2,sunlight,housekeeping,92.0,52.0,40.0,128.74,80.46
+baseline_nominal,Baseline Nominal Imaging,134,2,sunlight,housekeeping,92.0,52.0,40.0,129.35,80.85
+baseline_nominal,Baseline Nominal Imaging,135,2,sunlight,housekeeping,92.0,52.0,40.0,129.97,81.23
+baseline_nominal,Baseline Nominal Imaging,136,2,sunlight,housekeeping,92.0,52.0,40.0,130.58,81.61
+baseline_nominal,Baseline Nominal Imaging,137,2,sunlight,housekeeping,92.0,52.0,40.0,131.19,82.00
+baseline_nominal,Baseline Nominal Imaging,138,2,sunlight,housekeeping,92.0,52.0,40.0,131.81,82.38
+baseline_nominal,Baseline Nominal Imaging,139,2,sunlight,housekeeping,92.0,52.0,40.0,132.42,82.76
+baseline_nominal,Baseline Nominal Imaging,140,2,sunlight,housekeeping,92.0,52.0,40.0,133.03,83.15
+baseline_nominal,Baseline Nominal Imaging,141,2,sunlight,housekeeping,92.0,52.0,40.0,133.65,83.53
+baseline_nominal,Baseline Nominal Imaging,142,2,sunlight,downlink,92.0,72.0,20.0,133.95,83.72
+baseline_nominal,Baseline Nominal Imaging,143,2,sunlight,downlink,92.0,72.0,20.0,134.26,83.91
+baseline_nominal,Baseline Nominal Imaging,144,2,sunlight,downlink,92.0,72.0,20.0,134.57,84.10
+baseline_nominal,Baseline Nominal Imaging,145,2,sunlight,downlink,92.0,72.0,20.0,134.87,84.30
+baseline_nominal,Baseline Nominal Imaging,146,2,sunlight,downlink,92.0,72.0,20.0,135.18,84.49
+baseline_nominal,Baseline Nominal Imaging,147,2,sunlight,downlink,92.0,72.0,20.0,135.49,84.68
+baseline_nominal,Baseline Nominal Imaging,148,2,sunlight,downlink,92.0,72.0,20.0,135.79,84.87
+baseline_nominal,Baseline Nominal Imaging,149,2,sunlight,downlink,92.0,72.0,20.0,136.10,85.06
+baseline_nominal,Baseline Nominal Imaging,150,2,sunlight,downlink,92.0,72.0,20.0,136.41,85.25
+baseline_nominal,Baseline Nominal Imaging,151,2,sunlight,downlink,92.0,72.0,20.0,136.71,85.45
+baseline_nominal,Baseline Nominal Imaging,152,2,sunlight,downlink,92.0,72.0,20.0,137.02,85.64
+baseline_nominal,Baseline Nominal Imaging,153,2,sunlight,downlink,92.0,72.0,20.0,137.33,85.83
+baseline_nominal,Baseline Nominal Imaging,154,2,sunlight,downlink,92.0,72.0,20.0,137.63,86.02
+baseline_nominal,Baseline Nominal Imaging,155,2,sunlight,downlink,92.0,72.0,20.0,137.94,86.21
+baseline_nominal,Baseline Nominal Imaging,156,2,sunlight,downlink,92.0,72.0,20.0,138.25,86.40
+baseline_nominal,Baseline Nominal Imaging,157,2,eclipse,eclipse_cruise,0.0,56.0,-56.0,137.25,85.78
+baseline_nominal,Baseline Nominal Imaging,158,2,eclipse,eclipse_cruise,0.0,56.0,-56.0,136.26,85.16
+baseline_nominal,Baseline Nominal Imaging,159,2,eclipse,eclipse_cruise,0.0,56.0,-56.0,135.27,84.54
+baseline_nominal,Baseline Nominal Imaging,160,2,eclipse,eclipse_cruise,0.0,56.0,-56.0,134.28,83.92
+baseline_nominal,Baseline Nominal Imaging,161,2,eclipse,eclipse_cruise,0.0,56.0,-56.0,133.28,83.30
+baseline_nominal,Baseline Nominal Imaging,162,2,eclipse,eclipse_cruise,0.0,56.0,-56.0,132.29,82.68
+baseline_nominal,Baseline Nominal Imaging,163,2,eclipse,eclipse_cruise,0.0,56.0,-56.0,131.30,82.06
+baseline_nominal,Baseline Nominal Imaging,164,2,eclipse,eclipse_cruise,0.0,56.0,-56.0,130.30,81.44
+baseline_nominal,Baseline Nominal Imaging,165,2,eclipse,eclipse_cruise,0.0,56.0,-56.0,129.31,80.82
+baseline_nominal,Baseline Nominal Imaging,166,2,eclipse,eclipse_cruise,0.0,56.0,-56.0,128.32,80.20
+baseline_nominal,Baseline Nominal Imaging,167,2,eclipse,eclipse_cruise,0.0,56.0,-56.0,127.33,79.58
+baseline_nominal,Baseline Nominal Imaging,168,2,eclipse,eclipse_cruise,0.0,56.0,-56.0,126.33,78.96
+baseline_nominal,Baseline Nominal Imaging,169,2,eclipse,eclipse_cruise,0.0,56.0,-56.0,125.34,78.34
+baseline_nominal,Baseline Nominal Imaging,170,2,eclipse,eclipse_cruise,0.0,56.0,-56.0,124.35,77.72
+baseline_nominal,Baseline Nominal Imaging,171,2,eclipse,eclipse_cruise,0.0,56.0,-56.0,123.35,77.10
+baseline_nominal,Baseline Nominal Imaging,172,2,eclipse,eclipse_cruise,0.0,56.0,-56.0,122.36,76.48
+baseline_nominal,Baseline Nominal Imaging,173,2,eclipse,eclipse_cruise,0.0,56.0,-56.0,121.37,75.86
+baseline_nominal,Baseline Nominal Imaging,174,2,eclipse,eclipse_cruise,0.0,56.0,-56.0,120.38,75.23
+baseline_nominal,Baseline Nominal Imaging,175,2,eclipse,eclipse_cruise,0.0,56.0,-56.0,119.38,74.61
+baseline_nominal,Baseline Nominal Imaging,176,2,eclipse,eclipse_cruise,0.0,56.0,-56.0,118.39,73.99
+baseline_nominal,Baseline Nominal Imaging,177,2,eclipse,eclipse_quiet,0.0,50.0,-50.0,117.50,73.44
+baseline_nominal,Baseline Nominal Imaging,178,2,eclipse,eclipse_quiet,0.0,50.0,-50.0,116.62,72.89
+baseline_nominal,Baseline Nominal Imaging,179,2,eclipse,eclipse_quiet,0.0,50.0,-50.0,115.73,72.33
+baseline_nominal,Baseline Nominal Imaging,180,2,eclipse,eclipse_quiet,0.0,50.0,-50.0,114.84,71.78
+baseline_nominal,Baseline Nominal Imaging,181,2,eclipse,eclipse_quiet,0.0,50.0,-50.0,113.96,71.22
+baseline_nominal,Baseline Nominal Imaging,182,2,eclipse,eclipse_quiet,0.0,50.0,-50.0,113.07,70.67
+baseline_nominal,Baseline Nominal Imaging,183,2,eclipse,eclipse_quiet,0.0,50.0,-50.0,112.18,70.12
+baseline_nominal,Baseline Nominal Imaging,184,2,eclipse,eclipse_quiet,0.0,50.0,-50.0,111.30,69.56
+baseline_nominal,Baseline Nominal Imaging,185,2,eclipse,eclipse_quiet,0.0,50.0,-50.0,110.41,69.01
+baseline_nominal,Baseline Nominal Imaging,186,2,eclipse,eclipse_quiet,0.0,50.0,-50.0,109.52,68.45
+baseline_nominal,Baseline Nominal Imaging,187,2,eclipse,eclipse_quiet,0.0,50.0,-50.0,108.64,67.90
+baseline_nominal,Baseline Nominal Imaging,188,2,eclipse,eclipse_quiet,0.0,50.0,-50.0,107.75,67.34
+baseline_nominal,Baseline Nominal Imaging,189,2,eclipse,eclipse_quiet,0.0,50.0,-50.0,106.86,66.79
+baseline_nominal,Baseline Nominal Imaging,190,2,eclipse,eclipse_quiet,0.0,50.0,-50.0,105.98,66.24
+baseline_nominal,Baseline Nominal Imaging,191,2,eclipse,eclipse_quiet,0.0,50.0,-50.0,105.09,65.68
+baseline_nominal,Baseline Nominal Imaging,192,3,sunlight,acquisition,92.0,66.0,26.0,105.49,65.93
+baseline_nominal,Baseline Nominal Imaging,193,3,sunlight,acquisition,92.0,66.0,26.0,105.89,66.18
+baseline_nominal,Baseline Nominal Imaging,194,3,sunlight,acquisition,92.0,66.0,26.0,106.29,66.43
+baseline_nominal,Baseline Nominal Imaging,195,3,sunlight,acquisition,92.0,66.0,26.0,106.69,66.68
+baseline_nominal,Baseline Nominal Imaging,196,3,sunlight,acquisition,92.0,66.0,26.0,107.09,66.93
+baseline_nominal,Baseline Nominal Imaging,197,3,sunlight,acquisition,92.0,66.0,26.0,107.48,67.18
+baseline_nominal,Baseline Nominal Imaging,198,3,sunlight,acquisition,92.0,66.0,26.0,107.88,67.43
+baseline_nominal,Baseline Nominal Imaging,199,3,sunlight,acquisition,92.0,66.0,26.0,108.28,67.68
+baseline_nominal,Baseline Nominal Imaging,200,3,sunlight,survey,92.0,102.0,-10.0,108.10,67.56
+baseline_nominal,Baseline Nominal Imaging,201,3,sunlight,survey,92.0,102.0,-10.0,107.93,67.45
+baseline_nominal,Baseline Nominal Imaging,202,3,sunlight,survey,92.0,102.0,-10.0,107.75,67.34
+baseline_nominal,Baseline Nominal Imaging,203,3,sunlight,survey,92.0,102.0,-10.0,107.57,67.23
+baseline_nominal,Baseline Nominal Imaging,204,3,sunlight,survey,92.0,102.0,-10.0,107.39,67.12
+baseline_nominal,Baseline Nominal Imaging,205,3,sunlight,survey,92.0,102.0,-10.0,107.22,67.01
+baseline_nominal,Baseline Nominal Imaging,206,3,sunlight,survey,92.0,102.0,-10.0,107.04,66.90
+baseline_nominal,Baseline Nominal Imaging,207,3,sunlight,survey,92.0,102.0,-10.0,106.86,66.79
+baseline_nominal,Baseline Nominal Imaging,208,3,sunlight,survey,92.0,102.0,-10.0,106.69,66.68
+baseline_nominal,Baseline Nominal Imaging,209,3,sunlight,survey,92.0,102.0,-10.0,106.51,66.57
+baseline_nominal,Baseline Nominal Imaging,210,3,sunlight,survey,92.0,102.0,-10.0,106.33,66.46
+baseline_nominal,Baseline Nominal Imaging,211,3,sunlight,survey,92.0,102.0,-10.0,106.15,66.35
+baseline_nominal,Baseline Nominal Imaging,212,3,sunlight,survey,92.0,102.0,-10.0,105.98,66.24
+baseline_nominal,Baseline Nominal Imaging,213,3,sunlight,survey,92.0,102.0,-10.0,105.80,66.12
+baseline_nominal,Baseline Nominal Imaging,214,3,sunlight,survey,92.0,102.0,-10.0,105.62,66.01
+baseline_nominal,Baseline Nominal Imaging,215,3,sunlight,survey,92.0,102.0,-10.0,105.44,65.90
+baseline_nominal,Baseline Nominal Imaging,216,3,sunlight,survey,92.0,102.0,-10.0,105.27,65.79
+baseline_nominal,Baseline Nominal Imaging,217,3,sunlight,survey,92.0,102.0,-10.0,105.09,65.68
+baseline_nominal,Baseline Nominal Imaging,218,3,sunlight,survey,92.0,102.0,-10.0,104.91,65.57
+baseline_nominal,Baseline Nominal Imaging,219,3,sunlight,survey,92.0,102.0,-10.0,104.74,65.46
+baseline_nominal,Baseline Nominal Imaging,220,3,sunlight,survey,92.0,102.0,-10.0,104.56,65.35
+baseline_nominal,Baseline Nominal Imaging,221,3,sunlight,survey,92.0,102.0,-10.0,104.38,65.24
+baseline_nominal,Baseline Nominal Imaging,222,3,sunlight,housekeeping,92.0,52.0,40.0,104.99,65.62
+baseline_nominal,Baseline Nominal Imaging,223,3,sunlight,housekeeping,92.0,52.0,40.0,105.61,66.00
+baseline_nominal,Baseline Nominal Imaging,224,3,sunlight,housekeeping,92.0,52.0,40.0,106.22,66.39
+baseline_nominal,Baseline Nominal Imaging,225,3,sunlight,housekeeping,92.0,52.0,40.0,106.83,66.77
+baseline_nominal,Baseline Nominal Imaging,226,3,sunlight,housekeeping,92.0,52.0,40.0,107.45,67.15
+baseline_nominal,Baseline Nominal Imaging,227,3,sunlight,housekeeping,92.0,52.0,40.0,108.06,67.54
+baseline_nominal,Baseline Nominal Imaging,228,3,sunlight,housekeeping,92.0,52.0,40.0,108.67,67.92
+baseline_nominal,Baseline Nominal Imaging,229,3,sunlight,housekeeping,92.0,52.0,40.0,109.29,68.30
+baseline_nominal,Baseline Nominal Imaging,230,3,sunlight,housekeeping,92.0,52.0,40.0,109.90,68.69
+baseline_nominal,Baseline Nominal Imaging,231,3,sunlight,housekeeping,92.0,52.0,40.0,110.51,69.07
+baseline_nominal,Baseline Nominal Imaging,232,3,sunlight,housekeeping,92.0,52.0,40.0,111.13,69.45
+baseline_nominal,Baseline Nominal Imaging,233,3,sunlight,housekeeping,92.0,52.0,40.0,111.74,69.84
+baseline_nominal,Baseline Nominal Imaging,234,3,sunlight,housekeeping,92.0,52.0,40.0,112.35,70.22
+baseline_nominal,Baseline Nominal Imaging,235,3,sunlight,housekeeping,92.0,52.0,40.0,112.97,70.60
+baseline_nominal,Baseline Nominal Imaging,236,3,sunlight,housekeeping,92.0,52.0,40.0,113.58,70.99
+baseline_nominal,Baseline Nominal Imaging,237,3,sunlight,housekeeping,92.0,52.0,40.0,114.19,71.37
+baseline_nominal,Baseline Nominal Imaging,238,3,sunlight,downlink,92.0,72.0,20.0,114.50,71.56
+baseline_nominal,Baseline Nominal Imaging,239,3,sunlight,downlink,92.0,72.0,20.0,114.81,71.75
+baseline_nominal,Baseline Nominal Imaging,240,3,sunlight,downlink,92.0,72.0,20.0,115.11,71.95
+baseline_nominal,Baseline Nominal Imaging,241,3,sunlight,downlink,92.0,72.0,20.0,115.42,72.14
+baseline_nominal,Baseline Nominal Imaging,242,3,sunlight,downlink,92.0,72.0,20.0,115.73,72.33
+baseline_nominal,Baseline Nominal Imaging,243,3,sunlight,downlink,92.0,72.0,20.0,116.03,72.52
+baseline_nominal,Baseline Nominal Imaging,244,3,sunlight,downlink,92.0,72.0,20.0,116.34,72.71
+baseline_nominal,Baseline Nominal Imaging,245,3,sunlight,downlink,92.0,72.0,20.0,116.65,72.90
+baseline_nominal,Baseline Nominal Imaging,246,3,sunlight,downlink,92.0,72.0,20.0,116.95,73.10
+baseline_nominal,Baseline Nominal Imaging,247,3,sunlight,downlink,92.0,72.0,20.0,117.26,73.29
+baseline_nominal,Baseline Nominal Imaging,248,3,sunlight,downlink,92.0,72.0,20.0,117.57,73.48
+baseline_nominal,Baseline Nominal Imaging,249,3,sunlight,downlink,92.0,72.0,20.0,117.87,73.67
+baseline_nominal,Baseline Nominal Imaging,250,3,sunlight,downlink,92.0,72.0,20.0,118.18,73.86
+baseline_nominal,Baseline Nominal Imaging,251,3,sunlight,downlink,92.0,72.0,20.0,118.49,74.05
+baseline_nominal,Baseline Nominal Imaging,252,3,sunlight,downlink,92.0,72.0,20.0,118.79,74.25
+baseline_nominal,Baseline Nominal Imaging,253,3,eclipse,eclipse_cruise,0.0,56.0,-56.0,117.80,73.63
+baseline_nominal,Baseline Nominal Imaging,254,3,eclipse,eclipse_cruise,0.0,56.0,-56.0,116.81,73.01
+baseline_nominal,Baseline Nominal Imaging,255,3,eclipse,eclipse_cruise,0.0,56.0,-56.0,115.82,72.38
+baseline_nominal,Baseline Nominal Imaging,256,3,eclipse,eclipse_cruise,0.0,56.0,-56.0,114.82,71.76
+baseline_nominal,Baseline Nominal Imaging,257,3,eclipse,eclipse_cruise,0.0,56.0,-56.0,113.83,71.14
+baseline_nominal,Baseline Nominal Imaging,258,3,eclipse,eclipse_cruise,0.0,56.0,-56.0,112.84,70.52
+baseline_nominal,Baseline Nominal Imaging,259,3,eclipse,eclipse_cruise,0.0,56.0,-56.0,111.84,69.90
+baseline_nominal,Baseline Nominal Imaging,260,3,eclipse,eclipse_cruise,0.0,56.0,-56.0,110.85,69.28
+baseline_nominal,Baseline Nominal Imaging,261,3,eclipse,eclipse_cruise,0.0,56.0,-56.0,109.86,68.66
+baseline_nominal,Baseline Nominal Imaging,262,3,eclipse,eclipse_cruise,0.0,56.0,-56.0,108.86,68.04
+baseline_nominal,Baseline Nominal Imaging,263,3,eclipse,eclipse_cruise,0.0,56.0,-56.0,107.87,67.42
+baseline_nominal,Baseline Nominal Imaging,264,3,eclipse,eclipse_cruise,0.0,56.0,-56.0,106.88,66.80
+baseline_nominal,Baseline Nominal Imaging,265,3,eclipse,eclipse_cruise,0.0,56.0,-56.0,105.89,66.18
+baseline_nominal,Baseline Nominal Imaging,266,3,eclipse,eclipse_cruise,0.0,56.0,-56.0,104.89,65.56
+baseline_nominal,Baseline Nominal Imaging,267,3,eclipse,eclipse_cruise,0.0,56.0,-56.0,103.90,64.94
+baseline_nominal,Baseline Nominal Imaging,268,3,eclipse,eclipse_cruise,0.0,56.0,-56.0,102.91,64.32
+baseline_nominal,Baseline Nominal Imaging,269,3,eclipse,eclipse_cruise,0.0,56.0,-56.0,101.91,63.70
+baseline_nominal,Baseline Nominal Imaging,270,3,eclipse,eclipse_cruise,0.0,56.0,-56.0,100.92,63.08
+baseline_nominal,Baseline Nominal Imaging,271,3,eclipse,eclipse_cruise,0.0,56.0,-56.0,99.93,62.46
+baseline_nominal,Baseline Nominal Imaging,272,3,eclipse,eclipse_cruise,0.0,56.0,-56.0,98.94,61.83
+baseline_nominal,Baseline Nominal Imaging,273,3,eclipse,eclipse_quiet,0.0,50.0,-50.0,98.05,61.28
+baseline_nominal,Baseline Nominal Imaging,274,3,eclipse,eclipse_quiet,0.0,50.0,-50.0,97.16,60.73
+baseline_nominal,Baseline Nominal Imaging,275,3,eclipse,eclipse_quiet,0.0,50.0,-50.0,96.28,60.17
+baseline_nominal,Baseline Nominal Imaging,276,3,eclipse,eclipse_quiet,0.0,50.0,-50.0,95.39,59.62
+baseline_nominal,Baseline Nominal Imaging,277,3,eclipse,eclipse_quiet,0.0,50.0,-50.0,94.50,59.06
+baseline_nominal,Baseline Nominal Imaging,278,3,eclipse,eclipse_quiet,0.0,50.0,-50.0,93.62,58.51
+baseline_nominal,Baseline Nominal Imaging,279,3,eclipse,eclipse_quiet,0.0,50.0,-50.0,92.73,57.96
+baseline_nominal,Baseline Nominal Imaging,280,3,eclipse,eclipse_quiet,0.0,50.0,-50.0,91.84,57.40
+baseline_nominal,Baseline Nominal Imaging,281,3,eclipse,eclipse_quiet,0.0,50.0,-50.0,90.96,56.85
+baseline_nominal,Baseline Nominal Imaging,282,3,eclipse,eclipse_quiet,0.0,50.0,-50.0,90.07,56.29
+baseline_nominal,Baseline Nominal Imaging,283,3,eclipse,eclipse_quiet,0.0,50.0,-50.0,89.18,55.74
+baseline_nominal,Baseline Nominal Imaging,284,3,eclipse,eclipse_quiet,0.0,50.0,-50.0,88.30,55.19
+baseline_nominal,Baseline Nominal Imaging,285,3,eclipse,eclipse_quiet,0.0,50.0,-50.0,87.41,54.63
+baseline_nominal,Baseline Nominal Imaging,286,3,eclipse,eclipse_quiet,0.0,50.0,-50.0,86.52,54.08
+baseline_nominal,Baseline Nominal Imaging,287,3,eclipse,eclipse_quiet,0.0,50.0,-50.0,85.64,53.52
+payload_intensive,Payload Intensive Campaign,0,1,sunlight,fast_acquisition,104.0,66.0,38.0,144.58,90.36
+payload_intensive,Payload Intensive Campaign,1,1,sunlight,fast_acquisition,104.0,66.0,38.0,145.17,90.73
+payload_intensive,Payload Intensive Campaign,2,1,sunlight,fast_acquisition,104.0,66.0,38.0,145.75,91.09
+payload_intensive,Payload Intensive Campaign,3,1,sunlight,fast_acquisition,104.0,66.0,38.0,146.33,91.46
+payload_intensive,Payload Intensive Campaign,4,1,sunlight,fast_acquisition,104.0,66.0,38.0,146.91,91.82
+payload_intensive,Payload Intensive Campaign,5,1,sunlight,fast_acquisition,104.0,66.0,38.0,147.50,92.18
+payload_intensive,Payload Intensive Campaign,6,1,sunlight,extended_survey,104.0,102.0,2.0,147.53,92.20
+payload_intensive,Payload Intensive Campaign,7,1,sunlight,extended_survey,104.0,102.0,2.0,147.56,92.22
+payload_intensive,Payload Intensive Campaign,8,1,sunlight,extended_survey,104.0,102.0,2.0,147.59,92.24
+payload_intensive,Payload Intensive Campaign,9,1,sunlight,extended_survey,104.0,102.0,2.0,147.62,92.26
+payload_intensive,Payload Intensive Campaign,10,1,sunlight,extended_survey,104.0,102.0,2.0,147.65,92.28
+payload_intensive,Payload Intensive Campaign,11,1,sunlight,extended_survey,104.0,102.0,2.0,147.68,92.30
+payload_intensive,Payload Intensive Campaign,12,1,sunlight,extended_survey,104.0,102.0,2.0,147.71,92.32
+payload_intensive,Payload Intensive Campaign,13,1,sunlight,extended_survey,104.0,102.0,2.0,147.74,92.34
+payload_intensive,Payload Intensive Campaign,14,1,sunlight,extended_survey,104.0,102.0,2.0,147.77,92.36
+payload_intensive,Payload Intensive Campaign,15,1,sunlight,extended_survey,104.0,102.0,2.0,147.80,92.38
+payload_intensive,Payload Intensive Campaign,16,1,sunlight,extended_survey,104.0,102.0,2.0,147.83,92.40
+payload_intensive,Payload Intensive Campaign,17,1,sunlight,extended_survey,104.0,102.0,2.0,147.86,92.41
+payload_intensive,Payload Intensive Campaign,18,1,sunlight,extended_survey,104.0,102.0,2.0,147.89,92.43
+payload_intensive,Payload Intensive Campaign,19,1,sunlight,extended_survey,104.0,102.0,2.0,147.93,92.45
+payload_intensive,Payload Intensive Campaign,20,1,sunlight,extended_survey,104.0,102.0,2.0,147.96,92.47
+payload_intensive,Payload Intensive Campaign,21,1,sunlight,extended_survey,104.0,102.0,2.0,147.99,92.49
+payload_intensive,Payload Intensive Campaign,22,1,sunlight,extended_survey,104.0,102.0,2.0,148.02,92.51
+payload_intensive,Payload Intensive Campaign,23,1,sunlight,extended_survey,104.0,102.0,2.0,148.05,92.53
+payload_intensive,Payload Intensive Campaign,24,1,sunlight,extended_survey,104.0,102.0,2.0,148.08,92.55
+payload_intensive,Payload Intensive Campaign,25,1,sunlight,extended_survey,104.0,102.0,2.0,148.11,92.57
+payload_intensive,Payload Intensive Campaign,26,1,sunlight,extended_survey,104.0,102.0,2.0,148.14,92.59
+payload_intensive,Payload Intensive Campaign,27,1,sunlight,extended_survey,104.0,102.0,2.0,148.17,92.61
+payload_intensive,Payload Intensive Campaign,28,1,sunlight,extended_survey,104.0,102.0,2.0,148.20,92.63
+payload_intensive,Payload Intensive Campaign,29,1,sunlight,extended_survey,104.0,102.0,2.0,148.23,92.64
+payload_intensive,Payload Intensive Campaign,30,1,sunlight,extended_survey,104.0,102.0,2.0,148.26,92.66
+payload_intensive,Payload Intensive Campaign,31,1,sunlight,extended_survey,104.0,102.0,2.0,148.29,92.68
+payload_intensive,Payload Intensive Campaign,32,1,sunlight,extended_survey,104.0,102.0,2.0,148.32,92.70
+payload_intensive,Payload Intensive Campaign,33,1,sunlight,extended_survey,104.0,102.0,2.0,148.35,92.72
+payload_intensive,Payload Intensive Campaign,34,1,sunlight,calibration_window,104.0,123.0,-19.0,148.02,92.51
+payload_intensive,Payload Intensive Campaign,35,1,sunlight,calibration_window,104.0,123.0,-19.0,147.68,92.30
+payload_intensive,Payload Intensive Campaign,36,1,sunlight,calibration_window,104.0,123.0,-19.0,147.34,92.09
+payload_intensive,Payload Intensive Campaign,37,1,sunlight,calibration_window,104.0,123.0,-19.0,147.01,91.88
+payload_intensive,Payload Intensive Campaign,38,1,sunlight,calibration_window,104.0,123.0,-19.0,146.67,91.67
+payload_intensive,Payload Intensive Campaign,39,1,sunlight,calibration_window,104.0,123.0,-19.0,146.33,91.46
+payload_intensive,Payload Intensive Campaign,40,1,sunlight,calibration_window,104.0,123.0,-19.0,146.00,91.25
+payload_intensive,Payload Intensive Campaign,41,1,sunlight,calibration_window,104.0,123.0,-19.0,145.66,91.04
+payload_intensive,Payload Intensive Campaign,42,1,sunlight,calibration_window,104.0,123.0,-19.0,145.32,90.83
+payload_intensive,Payload Intensive Campaign,43,1,sunlight,calibration_window,104.0,123.0,-19.0,144.99,90.62
+payload_intensive,Payload Intensive Campaign,44,1,sunlight,high_rate_downlink,104.0,72.0,32.0,145.48,90.92
+payload_intensive,Payload Intensive Campaign,45,1,sunlight,high_rate_downlink,104.0,72.0,32.0,145.97,91.23
+payload_intensive,Payload Intensive Campaign,46,1,sunlight,high_rate_downlink,104.0,72.0,32.0,146.46,91.54
+payload_intensive,Payload Intensive Campaign,47,1,sunlight,high_rate_downlink,104.0,72.0,32.0,146.95,91.84
+payload_intensive,Payload Intensive Campaign,48,1,sunlight,high_rate_downlink,104.0,72.0,32.0,147.44,92.15
+payload_intensive,Payload Intensive Campaign,49,1,sunlight,high_rate_downlink,104.0,72.0,32.0,147.93,92.46
+payload_intensive,Payload Intensive Campaign,50,1,sunlight,high_rate_downlink,104.0,72.0,32.0,148.42,92.76
+payload_intensive,Payload Intensive Campaign,51,1,sunlight,high_rate_downlink,104.0,72.0,32.0,148.91,93.07
+payload_intensive,Payload Intensive Campaign,52,1,sunlight,high_rate_downlink,104.0,72.0,32.0,149.40,93.38
+payload_intensive,Payload Intensive Campaign,53,1,sunlight,high_rate_downlink,104.0,72.0,32.0,149.89,93.68
+payload_intensive,Payload Intensive Campaign,54,1,sunlight,high_rate_downlink,104.0,72.0,32.0,150.38,93.99
+payload_intensive,Payload Intensive Campaign,55,1,sunlight,high_rate_downlink,104.0,72.0,32.0,150.87,94.30
+payload_intensive,Payload Intensive Campaign,56,1,sunlight,high_rate_downlink,104.0,72.0,32.0,151.36,94.60
+payload_intensive,Payload Intensive Campaign,57,1,sunlight,high_rate_downlink,104.0,72.0,32.0,151.86,94.91
+payload_intensive,Payload Intensive Campaign,58,1,sunlight,high_rate_downlink,104.0,72.0,32.0,152.35,95.22
+payload_intensive,Payload Intensive Campaign,59,1,sunlight,high_rate_downlink,104.0,72.0,32.0,152.84,95.52
+payload_intensive,Payload Intensive Campaign,60,1,sunlight,high_rate_downlink,104.0,72.0,32.0,153.33,95.83
+payload_intensive,Payload Intensive Campaign,61,1,eclipse,eclipse_cruise,0.0,56.0,-56.0,152.33,95.21
+payload_intensive,Payload Intensive Campaign,62,1,eclipse,eclipse_cruise,0.0,56.0,-56.0,151.34,94.59
+payload_intensive,Payload Intensive Campaign,63,1,eclipse,eclipse_cruise,0.0,56.0,-56.0,150.35,93.97
+payload_intensive,Payload Intensive Campaign,64,1,eclipse,eclipse_cruise,0.0,56.0,-56.0,149.36,93.35
+payload_intensive,Payload Intensive Campaign,65,1,eclipse,eclipse_cruise,0.0,56.0,-56.0,148.36,92.73
+payload_intensive,Payload Intensive Campaign,66,1,eclipse,eclipse_cruise,0.0,56.0,-56.0,147.37,92.11
+payload_intensive,Payload Intensive Campaign,67,1,eclipse,eclipse_cruise,0.0,56.0,-56.0,146.38,91.49
+payload_intensive,Payload Intensive Campaign,68,1,eclipse,eclipse_cruise,0.0,56.0,-56.0,145.38,90.86
+payload_intensive,Payload Intensive Campaign,69,1,eclipse,eclipse_cruise,0.0,56.0,-56.0,144.39,90.24
+payload_intensive,Payload Intensive Campaign,70,1,eclipse,eclipse_cruise,0.0,56.0,-56.0,143.40,89.62
+payload_intensive,Payload Intensive Campaign,71,1,eclipse,eclipse_cruise,0.0,56.0,-56.0,142.41,89.00
+payload_intensive,Payload Intensive Campaign,72,1,eclipse,eclipse_cruise,0.0,56.0,-56.0,141.41,88.38
+payload_intensive,Payload Intensive Campaign,73,1,eclipse,eclipse_cruise,0.0,56.0,-56.0,140.42,87.76
+payload_intensive,Payload Intensive Campaign,74,1,eclipse,eclipse_cruise,0.0,56.0,-56.0,139.43,87.14
+payload_intensive,Payload Intensive Campaign,75,1,eclipse,eclipse_cruise,0.0,56.0,-56.0,138.43,86.52
+payload_intensive,Payload Intensive Campaign,76,1,eclipse,eclipse_cruise,0.0,56.0,-56.0,137.44,85.90
+payload_intensive,Payload Intensive Campaign,77,1,eclipse,eclipse_cruise,0.0,56.0,-56.0,136.45,85.28
+payload_intensive,Payload Intensive Campaign,78,1,eclipse,eclipse_cruise,0.0,56.0,-56.0,135.45,84.66
+payload_intensive,Payload Intensive Campaign,79,1,eclipse,eclipse_cruise,0.0,56.0,-56.0,134.46,84.04
+payload_intensive,Payload Intensive Campaign,80,1,eclipse,eclipse_cruise,0.0,56.0,-56.0,133.47,83.42
+payload_intensive,Payload Intensive Campaign,81,1,eclipse,eclipse_cruise,0.0,56.0,-56.0,132.48,82.80
+payload_intensive,Payload Intensive Campaign,82,1,eclipse,eclipse_cruise,0.0,56.0,-56.0,131.48,82.18
+payload_intensive,Payload Intensive Campaign,83,1,eclipse,eclipse_cruise,0.0,56.0,-56.0,130.49,81.56
+payload_intensive,Payload Intensive Campaign,84,1,eclipse,eclipse_cruise,0.0,56.0,-56.0,129.50,80.94
+payload_intensive,Payload Intensive Campaign,85,1,eclipse,eclipse_cruise,0.0,56.0,-56.0,128.50,80.32
+payload_intensive,Payload Intensive Campaign,86,1,eclipse,eclipse_quiet,0.0,50.0,-50.0,127.62,79.76
+payload_intensive,Payload Intensive Campaign,87,1,eclipse,eclipse_quiet,0.0,50.0,-50.0,126.73,79.21
+payload_intensive,Payload Intensive Campaign,88,1,eclipse,eclipse_quiet,0.0,50.0,-50.0,125.84,78.65
+payload_intensive,Payload Intensive Campaign,89,1,eclipse,eclipse_quiet,0.0,50.0,-50.0,124.96,78.10
+payload_intensive,Payload Intensive Campaign,90,1,eclipse,eclipse_quiet,0.0,50.0,-50.0,124.07,77.54
+payload_intensive,Payload Intensive Campaign,91,1,eclipse,eclipse_quiet,0.0,50.0,-50.0,123.19,76.99
+payload_intensive,Payload Intensive Campaign,92,1,eclipse,eclipse_quiet,0.0,50.0,-50.0,122.30,76.44
+payload_intensive,Payload Intensive Campaign,93,1,eclipse,eclipse_quiet,0.0,50.0,-50.0,121.41,75.88
+payload_intensive,Payload Intensive Campaign,94,1,eclipse,eclipse_quiet,0.0,50.0,-50.0,120.53,75.33
+payload_intensive,Payload Intensive Campaign,95,1,eclipse,eclipse_quiet,0.0,50.0,-50.0,119.64,74.77
+payload_intensive,Payload Intensive Campaign,96,2,sunlight,fast_acquisition,104.0,66.0,38.0,120.22,75.14
+payload_intensive,Payload Intensive Campaign,97,2,sunlight,fast_acquisition,104.0,66.0,38.0,120.80,75.50
+payload_intensive,Payload Intensive Campaign,98,2,sunlight,fast_acquisition,104.0,66.0,38.0,121.39,75.87
+payload_intensive,Payload Intensive Campaign,99,2,sunlight,fast_acquisition,104.0,66.0,38.0,121.97,76.23
+payload_intensive,Payload Intensive Campaign,100,2,sunlight,fast_acquisition,104.0,66.0,38.0,122.55,76.60
+payload_intensive,Payload Intensive Campaign,101,2,sunlight,fast_acquisition,104.0,66.0,38.0,123.14,76.96
+payload_intensive,Payload Intensive Campaign,102,2,sunlight,extended_survey,104.0,102.0,2.0,123.17,76.98
+payload_intensive,Payload Intensive Campaign,103,2,sunlight,extended_survey,104.0,102.0,2.0,123.20,77.00
+payload_intensive,Payload Intensive Campaign,104,2,sunlight,extended_survey,104.0,102.0,2.0,123.23,77.02
+payload_intensive,Payload Intensive Campaign,105,2,sunlight,extended_survey,104.0,102.0,2.0,123.26,77.04
+payload_intensive,Payload Intensive Campaign,106,2,sunlight,extended_survey,104.0,102.0,2.0,123.29,77.06
+payload_intensive,Payload Intensive Campaign,107,2,sunlight,extended_survey,104.0,102.0,2.0,123.32,77.07
+payload_intensive,Payload Intensive Campaign,108,2,sunlight,extended_survey,104.0,102.0,2.0,123.35,77.09
+payload_intensive,Payload Intensive Campaign,109,2,sunlight,extended_survey,104.0,102.0,2.0,123.38,77.11
+payload_intensive,Payload Intensive Campaign,110,2,sunlight,extended_survey,104.0,102.0,2.0,123.41,77.13
+payload_intensive,Payload Intensive Campaign,111,2,sunlight,extended_survey,104.0,102.0,2.0,123.44,77.15
+payload_intensive,Payload Intensive Campaign,112,2,sunlight,extended_survey,104.0,102.0,2.0,123.47,77.17
+payload_intensive,Payload Intensive Campaign,113,2,sunlight,extended_survey,104.0,102.0,2.0,123.50,77.19
+payload_intensive,Payload Intensive Campaign,114,2,sunlight,extended_survey,104.0,102.0,2.0,123.53,77.21
+payload_intensive,Payload Intensive Campaign,115,2,sunlight,extended_survey,104.0,102.0,2.0,123.56,77.23
+payload_intensive,Payload Intensive Campaign,116,2,sunlight,extended_survey,104.0,102.0,2.0,123.60,77.25
+payload_intensive,Payload Intensive Campaign,117,2,sunlight,extended_survey,104.0,102.0,2.0,123.63,77.27
+payload_intensive,Payload Intensive Campaign,118,2,sunlight,extended_survey,104.0,102.0,2.0,123.66,77.29
+payload_intensive,Payload Intensive Campaign,119,2,sunlight,extended_survey,104.0,102.0,2.0,123.69,77.30
+payload_intensive,Payload Intensive Campaign,120,2,sunlight,extended_survey,104.0,102.0,2.0,123.72,77.32
+payload_intensive,Payload Intensive Campaign,121,2,sunlight,extended_survey,104.0,102.0,2.0,123.75,77.34
+payload_intensive,Payload Intensive Campaign,122,2,sunlight,extended_survey,104.0,102.0,2.0,123.78,77.36
+payload_intensive,Payload Intensive Campaign,123,2,sunlight,extended_survey,104.0,102.0,2.0,123.81,77.38
+payload_intensive,Payload Intensive Campaign,124,2,sunlight,extended_survey,104.0,102.0,2.0,123.84,77.40
+payload_intensive,Payload Intensive Campaign,125,2,sunlight,extended_survey,104.0,102.0,2.0,123.87,77.42
+payload_intensive,Payload Intensive Campaign,126,2,sunlight,extended_survey,104.0,102.0,2.0,123.90,77.44
+payload_intensive,Payload Intensive Campaign,127,2,sunlight,extended_survey,104.0,102.0,2.0,123.93,77.46
+payload_intensive,Payload Intensive Campaign,128,2,sunlight,extended_survey,104.0,102.0,2.0,123.96,77.48
+payload_intensive,Payload Intensive Campaign,129,2,sunlight,extended_survey,104.0,102.0,2.0,123.99,77.50
+payload_intensive,Payload Intensive Campaign,130,2,sunlight,calibration_window,104.0,123.0,-19.0,123.66,77.29
+payload_intensive,Payload Intensive Campaign,131,2,sunlight,calibration_window,104.0,123.0,-19.0,123.32,77.08
+payload_intensive,Payload Intensive Campaign,132,2,sunlight,calibration_window,104.0,123.0,-19.0,122.98,76.86
+payload_intensive,Payload Intensive Campaign,133,2,sunlight,calibration_window,104.0,123.0,-19.0,122.65,76.65
+payload_intensive,Payload Intensive Campaign,134,2,sunlight,calibration_window,104.0,123.0,-19.0,122.31,76.44
+payload_intensive,Payload Intensive Campaign,135,2,sunlight,calibration_window,104.0,123.0,-19.0,121.97,76.23
+payload_intensive,Payload Intensive Campaign,136,2,sunlight,calibration_window,104.0,123.0,-19.0,121.64,76.02
+payload_intensive,Payload Intensive Campaign,137,2,sunlight,calibration_window,104.0,123.0,-19.0,121.30,75.81
+payload_intensive,Payload Intensive Campaign,138,2,sunlight,calibration_window,104.0,123.0,-19.0,120.96,75.60
+payload_intensive,Payload Intensive Campaign,139,2,sunlight,calibration_window,104.0,123.0,-19.0,120.63,75.39
+payload_intensive,Payload Intensive Campaign,140,2,sunlight,high_rate_downlink,104.0,72.0,32.0,121.12,75.70
+payload_intensive,Payload Intensive Campaign,141,2,sunlight,high_rate_downlink,104.0,72.0,32.0,121.61,76.00
+payload_intensive,Payload Intensive Campaign,142,2,sunlight,high_rate_downlink,104.0,72.0,32.0,122.10,76.31
+payload_intensive,Payload Intensive Campaign,143,2,sunlight,high_rate_downlink,104.0,72.0,32.0,122.59,76.62
+payload_intensive,Payload Intensive Campaign,144,2,sunlight,high_rate_downlink,104.0,72.0,32.0,123.08,76.92
+payload_intensive,Payload Intensive Campaign,145,2,sunlight,high_rate_downlink,104.0,72.0,32.0,123.57,77.23
+payload_intensive,Payload Intensive Campaign,146,2,sunlight,high_rate_downlink,104.0,72.0,32.0,124.06,77.54
+payload_intensive,Payload Intensive Campaign,147,2,sunlight,high_rate_downlink,104.0,72.0,32.0,124.55,77.84
+payload_intensive,Payload Intensive Campaign,148,2,sunlight,high_rate_downlink,104.0,72.0,32.0,125.04,78.15
+payload_intensive,Payload Intensive Campaign,149,2,sunlight,high_rate_downlink,104.0,72.0,32.0,125.53,78.46
+payload_intensive,Payload Intensive Campaign,150,2,sunlight,high_rate_downlink,104.0,72.0,32.0,126.02,78.76
+payload_intensive,Payload Intensive Campaign,151,2,sunlight,high_rate_downlink,104.0,72.0,32.0,126.51,79.07
+payload_intensive,Payload Intensive Campaign,152,2,sunlight,high_rate_downlink,104.0,72.0,32.0,127.00,79.38
+payload_intensive,Payload Intensive Campaign,153,2,sunlight,high_rate_downlink,104.0,72.0,32.0,127.49,79.68
+payload_intensive,Payload Intensive Campaign,154,2,sunlight,high_rate_downlink,104.0,72.0,32.0,127.99,79.99
+payload_intensive,Payload Intensive Campaign,155,2,sunlight,high_rate_downlink,104.0,72.0,32.0,128.48,80.30
+payload_intensive,Payload Intensive Campaign,156,2,sunlight,high_rate_downlink,104.0,72.0,32.0,128.97,80.60
+payload_intensive,Payload Intensive Campaign,157,2,eclipse,eclipse_cruise,0.0,56.0,-56.0,127.97,79.98
+payload_intensive,Payload Intensive Campaign,158,2,eclipse,eclipse_cruise,0.0,56.0,-56.0,126.98,79.36
+payload_intensive,Payload Intensive Campaign,159,2,eclipse,eclipse_cruise,0.0,56.0,-56.0,125.99,78.74
+payload_intensive,Payload Intensive Campaign,160,2,eclipse,eclipse_cruise,0.0,56.0,-56.0,124.99,78.12
+payload_intensive,Payload Intensive Campaign,161,2,eclipse,eclipse_cruise,0.0,56.0,-56.0,124.00,77.50
+payload_intensive,Payload Intensive Campaign,162,2,eclipse,eclipse_cruise,0.0,56.0,-56.0,123.01,76.88
+payload_intensive,Payload Intensive Campaign,163,2,eclipse,eclipse_cruise,0.0,56.0,-56.0,122.02,76.26
+payload_intensive,Payload Intensive Campaign,164,2,eclipse,eclipse_cruise,0.0,56.0,-56.0,121.02,75.64
+payload_intensive,Payload Intensive Campaign,165,2,eclipse,eclipse_cruise,0.0,56.0,-56.0,120.03,75.02
+payload_intensive,Payload Intensive Campaign,166,2,eclipse,eclipse_cruise,0.0,56.0,-56.0,119.04,74.40
+payload_intensive,Payload Intensive Campaign,167,2,eclipse,eclipse_cruise,0.0,56.0,-56.0,118.04,73.78
+payload_intensive,Payload Intensive Campaign,168,2,eclipse,eclipse_cruise,0.0,56.0,-56.0,117.05,73.16
+payload_intensive,Payload Intensive Campaign,169,2,eclipse,eclipse_cruise,0.0,56.0,-56.0,116.06,72.54
+payload_intensive,Payload Intensive Campaign,170,2,eclipse,eclipse_cruise,0.0,56.0,-56.0,115.07,71.92
+payload_intensive,Payload Intensive Campaign,171,2,eclipse,eclipse_cruise,0.0,56.0,-56.0,114.07,71.30
+payload_intensive,Payload Intensive Campaign,172,2,eclipse,eclipse_cruise,0.0,56.0,-56.0,113.08,70.67
+payload_intensive,Payload Intensive Campaign,173,2,eclipse,eclipse_cruise,0.0,56.0,-56.0,112.09,70.05
+payload_intensive,Payload Intensive Campaign,174,2,eclipse,eclipse_cruise,0.0,56.0,-56.0,111.09,69.43
+payload_intensive,Payload Intensive Campaign,175,2,eclipse,eclipse_cruise,0.0,56.0,-56.0,110.10,68.81
+payload_intensive,Payload Intensive Campaign,176,2,eclipse,eclipse_cruise,0.0,56.0,-56.0,109.11,68.19
+payload_intensive,Payload Intensive Campaign,177,2,eclipse,eclipse_cruise,0.0,56.0,-56.0,108.12,67.57
+payload_intensive,Payload Intensive Campaign,178,2,eclipse,eclipse_cruise,0.0,56.0,-56.0,107.12,66.95
+payload_intensive,Payload Intensive Campaign,179,2,eclipse,eclipse_cruise,0.0,56.0,-56.0,106.13,66.33
+payload_intensive,Payload Intensive Campaign,180,2,eclipse,eclipse_cruise,0.0,56.0,-56.0,105.14,65.71
+payload_intensive,Payload Intensive Campaign,181,2,eclipse,eclipse_cruise,0.0,56.0,-56.0,104.14,65.09
+payload_intensive,Payload Intensive Campaign,182,2,eclipse,eclipse_quiet,0.0,50.0,-50.0,103.26,64.54
+payload_intensive,Payload Intensive Campaign,183,2,eclipse,eclipse_quiet,0.0,50.0,-50.0,102.37,63.98
+payload_intensive,Payload Intensive Campaign,184,2,eclipse,eclipse_quiet,0.0,50.0,-50.0,101.48,63.43
+payload_intensive,Payload Intensive Campaign,185,2,eclipse,eclipse_quiet,0.0,50.0,-50.0,100.60,62.87
+payload_intensive,Payload Intensive Campaign,186,2,eclipse,eclipse_quiet,0.0,50.0,-50.0,99.71,62.32
+payload_intensive,Payload Intensive Campaign,187,2,eclipse,eclipse_quiet,0.0,50.0,-50.0,98.82,61.77
+payload_intensive,Payload Intensive Campaign,188,2,eclipse,eclipse_quiet,0.0,50.0,-50.0,97.94,61.21
+payload_intensive,Payload Intensive Campaign,189,2,eclipse,eclipse_quiet,0.0,50.0,-50.0,97.05,60.66
+payload_intensive,Payload Intensive Campaign,190,2,eclipse,eclipse_quiet,0.0,50.0,-50.0,96.17,60.10
+payload_intensive,Payload Intensive Campaign,191,2,eclipse,eclipse_quiet,0.0,50.0,-50.0,95.28,59.55
+payload_intensive,Payload Intensive Campaign,192,3,sunlight,fast_acquisition,104.0,66.0,38.0,95.86,59.91
+payload_intensive,Payload Intensive Campaign,193,3,sunlight,fast_acquisition,104.0,66.0,38.0,96.44,60.28
+payload_intensive,Payload Intensive Campaign,194,3,sunlight,fast_acquisition,104.0,66.0,38.0,97.03,60.64
+payload_intensive,Payload Intensive Campaign,195,3,sunlight,fast_acquisition,104.0,66.0,38.0,97.61,61.01
+payload_intensive,Payload Intensive Campaign,196,3,sunlight,fast_acquisition,104.0,66.0,38.0,98.19,61.37
+payload_intensive,Payload Intensive Campaign,197,3,sunlight,fast_acquisition,104.0,66.0,38.0,98.77,61.73
+payload_intensive,Payload Intensive Campaign,198,3,sunlight,extended_survey,104.0,102.0,2.0,98.81,61.75
+payload_intensive,Payload Intensive Campaign,199,3,sunlight,extended_survey,104.0,102.0,2.0,98.84,61.77
+payload_intensive,Payload Intensive Campaign,200,3,sunlight,extended_survey,104.0,102.0,2.0,98.87,61.79
+payload_intensive,Payload Intensive Campaign,201,3,sunlight,extended_survey,104.0,102.0,2.0,98.90,61.81
+payload_intensive,Payload Intensive Campaign,202,3,sunlight,extended_survey,104.0,102.0,2.0,98.93,61.83
+payload_intensive,Payload Intensive Campaign,203,3,sunlight,extended_survey,104.0,102.0,2.0,98.96,61.85
+payload_intensive,Payload Intensive Campaign,204,3,sunlight,extended_survey,104.0,102.0,2.0,98.99,61.87
+payload_intensive,Payload Intensive Campaign,205,3,sunlight,extended_survey,104.0,102.0,2.0,99.02,61.89
+payload_intensive,Payload Intensive Campaign,206,3,sunlight,extended_survey,104.0,102.0,2.0,99.05,61.91
+payload_intensive,Payload Intensive Campaign,207,3,sunlight,extended_survey,104.0,102.0,2.0,99.08,61.93
+payload_intensive,Payload Intensive Campaign,208,3,sunlight,extended_survey,104.0,102.0,2.0,99.11,61.94
+payload_intensive,Payload Intensive Campaign,209,3,sunlight,extended_survey,104.0,102.0,2.0,99.14,61.96
+payload_intensive,Payload Intensive Campaign,210,3,sunlight,extended_survey,104.0,102.0,2.0,99.17,61.98
+payload_intensive,Payload Intensive Campaign,211,3,sunlight,extended_survey,104.0,102.0,2.0,99.20,62.00
+payload_intensive,Payload Intensive Campaign,212,3,sunlight,extended_survey,104.0,102.0,2.0,99.23,62.02
+payload_intensive,Payload Intensive Campaign,213,3,sunlight,extended_survey,104.0,102.0,2.0,99.27,62.04
+payload_intensive,Payload Intensive Campaign,214,3,sunlight,extended_survey,104.0,102.0,2.0,99.30,62.06
+payload_intensive,Payload Intensive Campaign,215,3,sunlight,extended_survey,104.0,102.0,2.0,99.33,62.08
+payload_intensive,Payload Intensive Campaign,216,3,sunlight,extended_survey,104.0,102.0,2.0,99.36,62.10
+payload_intensive,Payload Intensive Campaign,217,3,sunlight,extended_survey,104.0,102.0,2.0,99.39,62.12
+payload_intensive,Payload Intensive Campaign,218,3,sunlight,extended_survey,104.0,102.0,2.0,99.42,62.14
+payload_intensive,Payload Intensive Campaign,219,3,sunlight,extended_survey,104.0,102.0,2.0,99.45,62.16
+payload_intensive,Payload Intensive Campaign,220,3,sunlight,extended_survey,104.0,102.0,2.0,99.48,62.17
+payload_intensive,Payload Intensive Campaign,221,3,sunlight,extended_survey,104.0,102.0,2.0,99.51,62.19
+payload_intensive,Payload Intensive Campaign,222,3,sunlight,extended_survey,104.0,102.0,2.0,99.54,62.21
+payload_intensive,Payload Intensive Campaign,223,3,sunlight,extended_survey,104.0,102.0,2.0,99.57,62.23
+payload_intensive,Payload Intensive Campaign,224,3,sunlight,extended_survey,104.0,102.0,2.0,99.60,62.25
+payload_intensive,Payload Intensive Campaign,225,3,sunlight,extended_survey,104.0,102.0,2.0,99.63,62.27
+payload_intensive,Payload Intensive Campaign,226,3,sunlight,calibration_window,104.0,123.0,-19.0,99.30,62.06
+payload_intensive,Payload Intensive Campaign,227,3,sunlight,calibration_window,104.0,123.0,-19.0,98.96,61.85
+payload_intensive,Payload Intensive Campaign,228,3,sunlight,calibration_window,104.0,123.0,-19.0,98.62,61.64
+payload_intensive,Payload Intensive Campaign,229,3,sunlight,calibration_window,104.0,123.0,-19.0,98.29,61.43
+payload_intensive,Payload Intensive Campaign,230,3,sunlight,calibration_window,104.0,123.0,-19.0,97.95,61.22
+payload_intensive,Payload Intensive Campaign,231,3,sunlight,calibration_window,104.0,123.0,-19.0,97.61,61.01
+payload_intensive,Payload Intensive Campaign,232,3,sunlight,calibration_window,104.0,123.0,-19.0,97.28,60.80
+payload_intensive,Payload Intensive Campaign,233,3,sunlight,calibration_window,104.0,123.0,-19.0,96.94,60.59
+payload_intensive,Payload Intensive Campaign,234,3,sunlight,calibration_window,104.0,123.0,-19.0,96.60,60.38
+payload_intensive,Payload Intensive Campaign,235,3,sunlight,calibration_window,104.0,123.0,-19.0,96.26,60.17
+payload_intensive,Payload Intensive Campaign,236,3,sunlight,high_rate_downlink,104.0,72.0,32.0,96.76,60.47
+payload_intensive,Payload Intensive Campaign,237,3,sunlight,high_rate_downlink,104.0,72.0,32.0,97.25,60.78
+payload_intensive,Payload Intensive Campaign,238,3,sunlight,high_rate_downlink,104.0,72.0,32.0,97.74,61.09
+payload_intensive,Payload Intensive Campaign,239,3,sunlight,high_rate_downlink,104.0,72.0,32.0,98.23,61.39
+payload_intensive,Payload Intensive Campaign,240,3,sunlight,high_rate_downlink,104.0,72.0,32.0,98.72,61.70
+payload_intensive,Payload Intensive Campaign,241,3,sunlight,high_rate_downlink,104.0,72.0,32.0,99.21,62.01
+payload_intensive,Payload Intensive Campaign,242,3,sunlight,high_rate_downlink,104.0,72.0,32.0,99.70,62.31
+payload_intensive,Payload Intensive Campaign,243,3,sunlight,high_rate_downlink,104.0,72.0,32.0,100.19,62.62
+payload_intensive,Payload Intensive Campaign,244,3,sunlight,high_rate_downlink,104.0,72.0,32.0,100.68,62.93
+payload_intensive,Payload Intensive Campaign,245,3,sunlight,high_rate_downlink,104.0,72.0,32.0,101.17,63.23
+payload_intensive,Payload Intensive Campaign,246,3,sunlight,high_rate_downlink,104.0,72.0,32.0,101.66,63.54
+payload_intensive,Payload Intensive Campaign,247,3,sunlight,high_rate_downlink,104.0,72.0,32.0,102.15,63.85
+payload_intensive,Payload Intensive Campaign,248,3,sunlight,high_rate_downlink,104.0,72.0,32.0,102.64,64.15
+payload_intensive,Payload Intensive Campaign,249,3,sunlight,high_rate_downlink,104.0,72.0,32.0,103.13,64.46
+payload_intensive,Payload Intensive Campaign,250,3,sunlight,high_rate_downlink,104.0,72.0,32.0,103.62,64.77
+payload_intensive,Payload Intensive Campaign,251,3,sunlight,high_rate_downlink,104.0,72.0,32.0,104.12,65.07
+payload_intensive,Payload Intensive Campaign,252,3,sunlight,high_rate_downlink,104.0,72.0,32.0,104.61,65.38
+payload_intensive,Payload Intensive Campaign,253,3,eclipse,eclipse_cruise,0.0,56.0,-56.0,103.61,64.76
+payload_intensive,Payload Intensive Campaign,254,3,eclipse,eclipse_cruise,0.0,56.0,-56.0,102.62,64.14
+payload_intensive,Payload Intensive Campaign,255,3,eclipse,eclipse_cruise,0.0,56.0,-56.0,101.63,63.52
+payload_intensive,Payload Intensive Campaign,256,3,eclipse,eclipse_cruise,0.0,56.0,-56.0,100.63,62.90
+payload_intensive,Payload Intensive Campaign,257,3,eclipse,eclipse_cruise,0.0,56.0,-56.0,99.64,62.28
+payload_intensive,Payload Intensive Campaign,258,3,eclipse,eclipse_cruise,0.0,56.0,-56.0,98.65,61.66
+payload_intensive,Payload Intensive Campaign,259,3,eclipse,eclipse_cruise,0.0,56.0,-56.0,97.66,61.03
+payload_intensive,Payload Intensive Campaign,260,3,eclipse,eclipse_cruise,0.0,56.0,-56.0,96.66,60.41
+payload_intensive,Payload Intensive Campaign,261,3,eclipse,eclipse_cruise,0.0,56.0,-56.0,95.67,59.79
+payload_intensive,Payload Intensive Campaign,262,3,eclipse,eclipse_cruise,0.0,56.0,-56.0,94.68,59.17
+payload_intensive,Payload Intensive Campaign,263,3,eclipse,eclipse_cruise,0.0,56.0,-56.0,93.68,58.55
+payload_intensive,Payload Intensive Campaign,264,3,eclipse,eclipse_cruise,0.0,56.0,-56.0,92.69,57.93
+payload_intensive,Payload Intensive Campaign,265,3,eclipse,eclipse_cruise,0.0,56.0,-56.0,91.70,57.31
+payload_intensive,Payload Intensive Campaign,266,3,eclipse,eclipse_cruise,0.0,56.0,-56.0,90.71,56.69
+payload_intensive,Payload Intensive Campaign,267,3,eclipse,eclipse_cruise,0.0,56.0,-56.0,89.71,56.07
+payload_intensive,Payload Intensive Campaign,268,3,eclipse,eclipse_cruise,0.0,56.0,-56.0,88.72,55.45
+payload_intensive,Payload Intensive Campaign,269,3,eclipse,eclipse_cruise,0.0,56.0,-56.0,87.73,54.83
+payload_intensive,Payload Intensive Campaign,270,3,eclipse,eclipse_cruise,0.0,56.0,-56.0,86.73,54.21
+payload_intensive,Payload Intensive Campaign,271,3,eclipse,eclipse_cruise,0.0,56.0,-56.0,85.74,53.59
+payload_intensive,Payload Intensive Campaign,272,3,eclipse,eclipse_cruise,0.0,56.0,-56.0,84.75,52.97
+payload_intensive,Payload Intensive Campaign,273,3,eclipse,eclipse_cruise,0.0,56.0,-56.0,83.75,52.35
+payload_intensive,Payload Intensive Campaign,274,3,eclipse,eclipse_cruise,0.0,56.0,-56.0,82.76,51.73
+payload_intensive,Payload Intensive Campaign,275,3,eclipse,eclipse_cruise,0.0,56.0,-56.0,81.77,51.11
+payload_intensive,Payload Intensive Campaign,276,3,eclipse,eclipse_cruise,0.0,56.0,-56.0,80.78,50.48
+payload_intensive,Payload Intensive Campaign,277,3,eclipse,eclipse_cruise,0.0,56.0,-56.0,79.78,49.86
+payload_intensive,Payload Intensive Campaign,278,3,eclipse,eclipse_quiet,0.0,50.0,-50.0,78.90,49.31
+payload_intensive,Payload Intensive Campaign,279,3,eclipse,eclipse_quiet,0.0,50.0,-50.0,78.01,48.76
+payload_intensive,Payload Intensive Campaign,280,3,eclipse,eclipse_quiet,0.0,50.0,-50.0,77.12,48.20
+payload_intensive,Payload Intensive Campaign,281,3,eclipse,eclipse_quiet,0.0,50.0,-50.0,76.24,47.65
+payload_intensive,Payload Intensive Campaign,282,3,eclipse,eclipse_quiet,0.0,50.0,-50.0,75.35,47.09
+payload_intensive,Payload Intensive Campaign,283,3,eclipse,eclipse_quiet,0.0,50.0,-50.0,74.46,46.54
+payload_intensive,Payload Intensive Campaign,284,3,eclipse,eclipse_quiet,0.0,50.0,-50.0,73.58,45.99
+payload_intensive,Payload Intensive Campaign,285,3,eclipse,eclipse_quiet,0.0,50.0,-50.0,72.69,45.43
+payload_intensive,Payload Intensive Campaign,286,3,eclipse,eclipse_quiet,0.0,50.0,-50.0,71.80,44.88
+payload_intensive,Payload Intensive Campaign,287,3,eclipse,eclipse_quiet,0.0,50.0,-50.0,70.92,44.32
+safe_mode_recovery,Safe-Mode Recovery,0,1,sunlight,safe_sunpoint,82.0,39.0,43.0,144.66,90.41
+safe_mode_recovery,Safe-Mode Recovery,1,1,sunlight,safe_sunpoint,82.0,39.0,43.0,145.32,90.82
+safe_mode_recovery,Safe-Mode Recovery,2,1,sunlight,safe_sunpoint,82.0,39.0,43.0,145.98,91.24
+safe_mode_recovery,Safe-Mode Recovery,3,1,sunlight,safe_sunpoint,82.0,39.0,43.0,146.64,91.65
+safe_mode_recovery,Safe-Mode Recovery,4,1,sunlight,safe_sunpoint,82.0,39.0,43.0,147.30,92.06
+safe_mode_recovery,Safe-Mode Recovery,5,1,sunlight,safe_sunpoint,82.0,39.0,43.0,147.96,92.47
+safe_mode_recovery,Safe-Mode Recovery,6,1,sunlight,safe_sunpoint,82.0,39.0,43.0,148.62,92.88
+safe_mode_recovery,Safe-Mode Recovery,7,1,sunlight,safe_sunpoint,82.0,39.0,43.0,149.27,93.30
+safe_mode_recovery,Safe-Mode Recovery,8,1,sunlight,safe_sunpoint,82.0,39.0,43.0,149.93,93.71
+safe_mode_recovery,Safe-Mode Recovery,9,1,sunlight,safe_sunpoint,82.0,39.0,43.0,150.59,94.12
+safe_mode_recovery,Safe-Mode Recovery,10,1,sunlight,safe_sunpoint,82.0,39.0,43.0,151.25,94.53
+safe_mode_recovery,Safe-Mode Recovery,11,1,sunlight,safe_sunpoint,82.0,39.0,43.0,151.91,94.95
+safe_mode_recovery,Safe-Mode Recovery,12,1,sunlight,safe_sunpoint,82.0,39.0,43.0,152.57,95.36
+safe_mode_recovery,Safe-Mode Recovery,13,1,sunlight,safe_sunpoint,82.0,39.0,43.0,153.23,95.77
+safe_mode_recovery,Safe-Mode Recovery,14,1,sunlight,safe_sunpoint,82.0,39.0,43.0,153.89,96.18
+safe_mode_recovery,Safe-Mode Recovery,15,1,sunlight,safe_sunpoint,82.0,39.0,43.0,154.55,96.59
+safe_mode_recovery,Safe-Mode Recovery,16,1,sunlight,safe_sunpoint,82.0,39.0,43.0,155.21,97.01
+safe_mode_recovery,Safe-Mode Recovery,17,1,sunlight,safe_sunpoint,82.0,39.0,43.0,155.87,97.42
+safe_mode_recovery,Safe-Mode Recovery,18,1,sunlight,recovery_checks,82.0,58.0,24.0,156.24,97.65
+safe_mode_recovery,Safe-Mode Recovery,19,1,sunlight,recovery_checks,82.0,58.0,24.0,156.60,97.88
+safe_mode_recovery,Safe-Mode Recovery,20,1,sunlight,recovery_checks,82.0,58.0,24.0,156.97,98.11
+safe_mode_recovery,Safe-Mode Recovery,21,1,sunlight,recovery_checks,82.0,58.0,24.0,157.34,98.34
+safe_mode_recovery,Safe-Mode Recovery,22,1,sunlight,recovery_checks,82.0,58.0,24.0,157.71,98.57
+safe_mode_recovery,Safe-Mode Recovery,23,1,sunlight,recovery_checks,82.0,58.0,24.0,158.08,98.80
+safe_mode_recovery,Safe-Mode Recovery,24,1,sunlight,recovery_checks,82.0,58.0,24.0,158.44,99.03
+safe_mode_recovery,Safe-Mode Recovery,25,1,sunlight,recovery_checks,82.0,58.0,24.0,158.81,99.26
+safe_mode_recovery,Safe-Mode Recovery,26,1,sunlight,recovery_checks,82.0,58.0,24.0,159.18,99.49
+safe_mode_recovery,Safe-Mode Recovery,27,1,sunlight,recovery_checks,82.0,58.0,24.0,159.55,99.72
+safe_mode_recovery,Safe-Mode Recovery,28,1,sunlight,recovery_checks,82.0,58.0,24.0,159.92,99.95
+safe_mode_recovery,Safe-Mode Recovery,29,1,sunlight,recovery_checks,82.0,58.0,24.0,160.00,100.00
+safe_mode_recovery,Safe-Mode Recovery,30,1,sunlight,low_rate_downlink,82.0,72.0,10.0,160.00,100.00
+safe_mode_recovery,Safe-Mode Recovery,31,1,sunlight,low_rate_downlink,82.0,72.0,10.0,160.00,100.00
+safe_mode_recovery,Safe-Mode Recovery,32,1,sunlight,low_rate_downlink,82.0,72.0,10.0,160.00,100.00
+safe_mode_recovery,Safe-Mode Recovery,33,1,sunlight,low_rate_downlink,82.0,72.0,10.0,160.00,100.00
+safe_mode_recovery,Safe-Mode Recovery,34,1,sunlight,low_rate_downlink,82.0,72.0,10.0,160.00,100.00
+safe_mode_recovery,Safe-Mode Recovery,35,1,sunlight,low_rate_downlink,82.0,72.0,10.0,160.00,100.00
+safe_mode_recovery,Safe-Mode Recovery,36,1,sunlight,low_rate_downlink,82.0,72.0,10.0,160.00,100.00
+safe_mode_recovery,Safe-Mode Recovery,37,1,sunlight,low_rate_downlink,82.0,72.0,10.0,160.00,100.00
+safe_mode_recovery,Safe-Mode Recovery,38,1,sunlight,low_rate_downlink,82.0,72.0,10.0,160.00,100.00
+safe_mode_recovery,Safe-Mode Recovery,39,1,sunlight,low_rate_downlink,82.0,72.0,10.0,160.00,100.00
+safe_mode_recovery,Safe-Mode Recovery,40,1,sunlight,low_rate_downlink,82.0,72.0,10.0,160.00,100.00
+safe_mode_recovery,Safe-Mode Recovery,41,1,sunlight,low_rate_downlink,82.0,72.0,10.0,160.00,100.00
+safe_mode_recovery,Safe-Mode Recovery,42,1,sunlight,low_rate_downlink,82.0,72.0,10.0,160.00,100.00
+safe_mode_recovery,Safe-Mode Recovery,43,1,sunlight,low_rate_downlink,82.0,72.0,10.0,160.00,100.00
+safe_mode_recovery,Safe-Mode Recovery,44,1,sunlight,low_rate_downlink,82.0,72.0,10.0,160.00,100.00
+safe_mode_recovery,Safe-Mode Recovery,45,1,sunlight,low_rate_downlink,82.0,72.0,10.0,160.00,100.00
+safe_mode_recovery,Safe-Mode Recovery,46,1,sunlight,low_rate_downlink,82.0,72.0,10.0,160.00,100.00
+safe_mode_recovery,Safe-Mode Recovery,47,1,sunlight,low_rate_downlink,82.0,72.0,10.0,160.00,100.00
+safe_mode_recovery,Safe-Mode Recovery,48,1,sunlight,low_rate_downlink,82.0,72.0,10.0,160.00,100.00
+safe_mode_recovery,Safe-Mode Recovery,49,1,sunlight,low_rate_downlink,82.0,72.0,10.0,160.00,100.00
+safe_mode_recovery,Safe-Mode Recovery,50,1,sunlight,low_rate_downlink,82.0,72.0,10.0,160.00,100.00
+safe_mode_recovery,Safe-Mode Recovery,51,1,sunlight,low_rate_downlink,82.0,72.0,10.0,160.00,100.00
+safe_mode_recovery,Safe-Mode Recovery,52,1,sunlight,low_rate_downlink,82.0,72.0,10.0,160.00,100.00
+safe_mode_recovery,Safe-Mode Recovery,53,1,sunlight,low_rate_downlink,82.0,72.0,10.0,160.00,100.00
+safe_mode_recovery,Safe-Mode Recovery,54,1,sunlight,low_rate_downlink,82.0,72.0,10.0,160.00,100.00
+safe_mode_recovery,Safe-Mode Recovery,55,1,sunlight,low_rate_downlink,82.0,72.0,10.0,160.00,100.00
+safe_mode_recovery,Safe-Mode Recovery,56,1,sunlight,low_rate_downlink,82.0,72.0,10.0,160.00,100.00
+safe_mode_recovery,Safe-Mode Recovery,57,1,sunlight,low_rate_downlink,82.0,72.0,10.0,160.00,100.00
+safe_mode_recovery,Safe-Mode Recovery,58,1,eclipse,safe_eclipse,0.0,39.0,-39.0,159.31,99.57
+safe_mode_recovery,Safe-Mode Recovery,59,1,eclipse,safe_eclipse,0.0,39.0,-39.0,158.62,99.14
+safe_mode_recovery,Safe-Mode Recovery,60,1,eclipse,safe_eclipse,0.0,39.0,-39.0,157.93,98.70
+safe_mode_recovery,Safe-Mode Recovery,61,1,eclipse,safe_eclipse,0.0,39.0,-39.0,157.23,98.27
+safe_mode_recovery,Safe-Mode Recovery,62,1,eclipse,safe_eclipse,0.0,39.0,-39.0,156.54,97.84
+safe_mode_recovery,Safe-Mode Recovery,63,1,eclipse,safe_eclipse,0.0,39.0,-39.0,155.85,97.41
+safe_mode_recovery,Safe-Mode Recovery,64,1,eclipse,safe_eclipse,0.0,39.0,-39.0,155.16,96.97
+safe_mode_recovery,Safe-Mode Recovery,65,1,eclipse,safe_eclipse,0.0,39.0,-39.0,154.47,96.54
+safe_mode_recovery,Safe-Mode Recovery,66,1,eclipse,safe_eclipse,0.0,39.0,-39.0,153.78,96.11
+safe_mode_recovery,Safe-Mode Recovery,67,1,eclipse,safe_eclipse,0.0,39.0,-39.0,153.09,95.68
+safe_mode_recovery,Safe-Mode Recovery,68,1,eclipse,safe_eclipse,0.0,39.0,-39.0,152.39,95.25
+safe_mode_recovery,Safe-Mode Recovery,69,1,eclipse,safe_eclipse,0.0,39.0,-39.0,151.70,94.81
+safe_mode_recovery,Safe-Mode Recovery,70,1,eclipse,safe_eclipse,0.0,39.0,-39.0,151.01,94.38
+safe_mode_recovery,Safe-Mode Recovery,71,1,eclipse,safe_eclipse,0.0,39.0,-39.0,150.32,93.95
+safe_mode_recovery,Safe-Mode Recovery,72,1,eclipse,safe_eclipse,0.0,39.0,-39.0,149.63,93.52
+safe_mode_recovery,Safe-Mode Recovery,73,1,eclipse,safe_eclipse,0.0,39.0,-39.0,148.94,93.09
+safe_mode_recovery,Safe-Mode Recovery,74,1,eclipse,safe_eclipse,0.0,39.0,-39.0,148.24,92.65
+safe_mode_recovery,Safe-Mode Recovery,75,1,eclipse,safe_eclipse,0.0,39.0,-39.0,147.55,92.22
+safe_mode_recovery,Safe-Mode Recovery,76,1,eclipse,safe_eclipse,0.0,39.0,-39.0,146.86,91.79
+safe_mode_recovery,Safe-Mode Recovery,77,1,eclipse,safe_eclipse,0.0,39.0,-39.0,146.17,91.36
+safe_mode_recovery,Safe-Mode Recovery,78,1,eclipse,safe_eclipse,0.0,39.0,-39.0,145.48,90.92
+safe_mode_recovery,Safe-Mode Recovery,79,1,eclipse,safe_eclipse,0.0,39.0,-39.0,144.79,90.49
+safe_mode_recovery,Safe-Mode Recovery,80,1,eclipse,safe_eclipse,0.0,39.0,-39.0,144.10,90.06
+safe_mode_recovery,Safe-Mode Recovery,81,1,eclipse,safe_eclipse,0.0,39.0,-39.0,143.40,89.63
+safe_mode_recovery,Safe-Mode Recovery,82,1,eclipse,safe_eclipse,0.0,39.0,-39.0,142.71,89.20
+safe_mode_recovery,Safe-Mode Recovery,83,1,eclipse,cold_monitoring,0.0,55.0,-55.0,141.74,88.59
+safe_mode_recovery,Safe-Mode Recovery,84,1,eclipse,cold_monitoring,0.0,55.0,-55.0,140.76,87.98
+safe_mode_recovery,Safe-Mode Recovery,85,1,eclipse,cold_monitoring,0.0,55.0,-55.0,139.79,87.37
+safe_mode_recovery,Safe-Mode Recovery,86,1,eclipse,cold_monitoring,0.0,55.0,-55.0,138.81,86.76
+safe_mode_recovery,Safe-Mode Recovery,87,1,eclipse,cold_monitoring,0.0,55.0,-55.0,137.84,86.15
+safe_mode_recovery,Safe-Mode Recovery,88,1,eclipse,cold_monitoring,0.0,55.0,-55.0,136.86,85.54
+safe_mode_recovery,Safe-Mode Recovery,89,1,eclipse,cold_monitoring,0.0,55.0,-55.0,135.89,84.93
+safe_mode_recovery,Safe-Mode Recovery,90,1,eclipse,cold_monitoring,0.0,55.0,-55.0,134.91,84.32
+safe_mode_recovery,Safe-Mode Recovery,91,1,eclipse,cold_monitoring,0.0,55.0,-55.0,133.94,83.71
+safe_mode_recovery,Safe-Mode Recovery,92,1,eclipse,cold_monitoring,0.0,55.0,-55.0,132.96,83.10
+safe_mode_recovery,Safe-Mode Recovery,93,1,eclipse,cold_monitoring,0.0,55.0,-55.0,131.99,82.49
+safe_mode_recovery,Safe-Mode Recovery,94,1,eclipse,cold_monitoring,0.0,55.0,-55.0,131.01,81.88
+safe_mode_recovery,Safe-Mode Recovery,95,1,eclipse,cold_monitoring,0.0,55.0,-55.0,130.04,81.27
+safe_mode_recovery,Safe-Mode Recovery,96,2,sunlight,safe_sunpoint,82.0,39.0,43.0,130.69,81.68
+safe_mode_recovery,Safe-Mode Recovery,97,2,sunlight,safe_sunpoint,82.0,39.0,43.0,131.35,82.10
+safe_mode_recovery,Safe-Mode Recovery,98,2,sunlight,safe_sunpoint,82.0,39.0,43.0,132.01,82.51
+safe_mode_recovery,Safe-Mode Recovery,99,2,sunlight,safe_sunpoint,82.0,39.0,43.0,132.67,82.92
+safe_mode_recovery,Safe-Mode Recovery,100,2,sunlight,safe_sunpoint,82.0,39.0,43.0,133.33,83.33
+safe_mode_recovery,Safe-Mode Recovery,101,2,sunlight,safe_sunpoint,82.0,39.0,43.0,133.99,83.74
+safe_mode_recovery,Safe-Mode Recovery,102,2,sunlight,safe_sunpoint,82.0,39.0,43.0,134.65,84.16
+safe_mode_recovery,Safe-Mode Recovery,103,2,sunlight,safe_sunpoint,82.0,39.0,43.0,135.31,84.57
+safe_mode_recovery,Safe-Mode Recovery,104,2,sunlight,safe_sunpoint,82.0,39.0,43.0,135.97,84.98
+safe_mode_recovery,Safe-Mode Recovery,105,2,sunlight,safe_sunpoint,82.0,39.0,43.0,136.63,85.39
+safe_mode_recovery,Safe-Mode Recovery,106,2,sunlight,safe_sunpoint,82.0,39.0,43.0,137.29,85.81
+safe_mode_recovery,Safe-Mode Recovery,107,2,sunlight,safe_sunpoint,82.0,39.0,43.0,137.95,86.22
+safe_mode_recovery,Safe-Mode Recovery,108,2,sunlight,safe_sunpoint,82.0,39.0,43.0,138.61,86.63
+safe_mode_recovery,Safe-Mode Recovery,109,2,sunlight,safe_sunpoint,82.0,39.0,43.0,139.27,87.04
+safe_mode_recovery,Safe-Mode Recovery,110,2,sunlight,safe_sunpoint,82.0,39.0,43.0,139.93,87.45
+safe_mode_recovery,Safe-Mode Recovery,111,2,sunlight,safe_sunpoint,82.0,39.0,43.0,140.58,87.87
+safe_mode_recovery,Safe-Mode Recovery,112,2,sunlight,safe_sunpoint,82.0,39.0,43.0,141.24,88.28
+safe_mode_recovery,Safe-Mode Recovery,113,2,sunlight,safe_sunpoint,82.0,39.0,43.0,141.90,88.69
+safe_mode_recovery,Safe-Mode Recovery,114,2,sunlight,recovery_checks,82.0,58.0,24.0,142.27,88.92
+safe_mode_recovery,Safe-Mode Recovery,115,2,sunlight,recovery_checks,82.0,58.0,24.0,142.64,89.15
+safe_mode_recovery,Safe-Mode Recovery,116,2,sunlight,recovery_checks,82.0,58.0,24.0,143.01,89.38
+safe_mode_recovery,Safe-Mode Recovery,117,2,sunlight,recovery_checks,82.0,58.0,24.0,143.38,89.61
+safe_mode_recovery,Safe-Mode Recovery,118,2,sunlight,recovery_checks,82.0,58.0,24.0,143.74,89.84
+safe_mode_recovery,Safe-Mode Recovery,119,2,sunlight,recovery_checks,82.0,58.0,24.0,144.11,90.07
+safe_mode_recovery,Safe-Mode Recovery,120,2,sunlight,recovery_checks,82.0,58.0,24.0,144.48,90.30
+safe_mode_recovery,Safe-Mode Recovery,121,2,sunlight,recovery_checks,82.0,58.0,24.0,144.85,90.53
+safe_mode_recovery,Safe-Mode Recovery,122,2,sunlight,recovery_checks,82.0,58.0,24.0,145.22,90.76
+safe_mode_recovery,Safe-Mode Recovery,123,2,sunlight,recovery_checks,82.0,58.0,24.0,145.58,90.99
+safe_mode_recovery,Safe-Mode Recovery,124,2,sunlight,recovery_checks,82.0,58.0,24.0,145.95,91.22
+safe_mode_recovery,Safe-Mode Recovery,125,2,sunlight,recovery_checks,82.0,58.0,24.0,146.32,91.45
+safe_mode_recovery,Safe-Mode Recovery,126,2,sunlight,low_rate_downlink,82.0,72.0,10.0,146.47,91.55
+safe_mode_recovery,Safe-Mode Recovery,127,2,sunlight,low_rate_downlink,82.0,72.0,10.0,146.63,91.64
+safe_mode_recovery,Safe-Mode Recovery,128,2,sunlight,low_rate_downlink,82.0,72.0,10.0,146.78,91.74
+safe_mode_recovery,Safe-Mode Recovery,129,2,sunlight,low_rate_downlink,82.0,72.0,10.0,146.93,91.83
+safe_mode_recovery,Safe-Mode Recovery,130,2,sunlight,low_rate_downlink,82.0,72.0,10.0,147.09,91.93
+safe_mode_recovery,Safe-Mode Recovery,131,2,sunlight,low_rate_downlink,82.0,72.0,10.0,147.24,92.02
+safe_mode_recovery,Safe-Mode Recovery,132,2,sunlight,low_rate_downlink,82.0,72.0,10.0,147.39,92.12
+safe_mode_recovery,Safe-Mode Recovery,133,2,sunlight,low_rate_downlink,82.0,72.0,10.0,147.55,92.22
+safe_mode_recovery,Safe-Mode Recovery,134,2,sunlight,low_rate_downlink,82.0,72.0,10.0,147.70,92.31
+safe_mode_recovery,Safe-Mode Recovery,135,2,sunlight,low_rate_downlink,82.0,72.0,10.0,147.85,92.41
+safe_mode_recovery,Safe-Mode Recovery,136,2,sunlight,low_rate_downlink,82.0,72.0,10.0,148.01,92.50
+safe_mode_recovery,Safe-Mode Recovery,137,2,sunlight,low_rate_downlink,82.0,72.0,10.0,148.16,92.60
+safe_mode_recovery,Safe-Mode Recovery,138,2,sunlight,low_rate_downlink,82.0,72.0,10.0,148.31,92.70
+safe_mode_recovery,Safe-Mode Recovery,139,2,sunlight,low_rate_downlink,82.0,72.0,10.0,148.47,92.79
+safe_mode_recovery,Safe-Mode Recovery,140,2,sunlight,low_rate_downlink,82.0,72.0,10.0,148.62,92.89
+safe_mode_recovery,Safe-Mode Recovery,141,2,sunlight,low_rate_downlink,82.0,72.0,10.0,148.77,92.98
+safe_mode_recovery,Safe-Mode Recovery,142,2,sunlight,low_rate_downlink,82.0,72.0,10.0,148.93,93.08
+safe_mode_recovery,Safe-Mode Recovery,143,2,sunlight,low_rate_downlink,82.0,72.0,10.0,149.08,93.17
+safe_mode_recovery,Safe-Mode Recovery,144,2,sunlight,low_rate_downlink,82.0,72.0,10.0,149.23,93.27
+safe_mode_recovery,Safe-Mode Recovery,145,2,sunlight,low_rate_downlink,82.0,72.0,10.0,149.39,93.37
+safe_mode_recovery,Safe-Mode Recovery,146,2,sunlight,low_rate_downlink,82.0,72.0,10.0,149.54,93.46
+safe_mode_recovery,Safe-Mode Recovery,147,2,sunlight,low_rate_downlink,82.0,72.0,10.0,149.69,93.56
+safe_mode_recovery,Safe-Mode Recovery,148,2,sunlight,low_rate_downlink,82.0,72.0,10.0,149.85,93.65
+safe_mode_recovery,Safe-Mode Recovery,149,2,sunlight,low_rate_downlink,82.0,72.0,10.0,150.00,93.75
+safe_mode_recovery,Safe-Mode Recovery,150,2,sunlight,low_rate_downlink,82.0,72.0,10.0,150.15,93.85
+safe_mode_recovery,Safe-Mode Recovery,151,2,sunlight,low_rate_downlink,82.0,72.0,10.0,150.31,93.94
+safe_mode_recovery,Safe-Mode Recovery,152,2,sunlight,low_rate_downlink,82.0,72.0,10.0,150.46,94.04
+safe_mode_recovery,Safe-Mode Recovery,153,2,sunlight,low_rate_downlink,82.0,72.0,10.0,150.61,94.13
+safe_mode_recovery,Safe-Mode Recovery,154,2,eclipse,safe_eclipse,0.0,39.0,-39.0,149.92,93.70
+safe_mode_recovery,Safe-Mode Recovery,155,2,eclipse,safe_eclipse,0.0,39.0,-39.0,149.23,93.27
+safe_mode_recovery,Safe-Mode Recovery,156,2,eclipse,safe_eclipse,0.0,39.0,-39.0,148.54,92.84
+safe_mode_recovery,Safe-Mode Recovery,157,2,eclipse,safe_eclipse,0.0,39.0,-39.0,147.85,92.40
+safe_mode_recovery,Safe-Mode Recovery,158,2,eclipse,safe_eclipse,0.0,39.0,-39.0,147.16,91.97
+safe_mode_recovery,Safe-Mode Recovery,159,2,eclipse,safe_eclipse,0.0,39.0,-39.0,146.46,91.54
+safe_mode_recovery,Safe-Mode Recovery,160,2,eclipse,safe_eclipse,0.0,39.0,-39.0,145.77,91.11
+safe_mode_recovery,Safe-Mode Recovery,161,2,eclipse,safe_eclipse,0.0,39.0,-39.0,145.08,90.68
+safe_mode_recovery,Safe-Mode Recovery,162,2,eclipse,safe_eclipse,0.0,39.0,-39.0,144.39,90.24
+safe_mode_recovery,Safe-Mode Recovery,163,2,eclipse,safe_eclipse,0.0,39.0,-39.0,143.70,89.81
+safe_mode_recovery,Safe-Mode Recovery,164,2,eclipse,safe_eclipse,0.0,39.0,-39.0,143.01,89.38
+safe_mode_recovery,Safe-Mode Recovery,165,2,eclipse,safe_eclipse,0.0,39.0,-39.0,142.31,88.95
+safe_mode_recovery,Safe-Mode Recovery,166,2,eclipse,safe_eclipse,0.0,39.0,-39.0,141.62,88.51
+safe_mode_recovery,Safe-Mode Recovery,167,2,eclipse,safe_eclipse,0.0,39.0,-39.0,140.93,88.08
+safe_mode_recovery,Safe-Mode Recovery,168,2,eclipse,safe_eclipse,0.0,39.0,-39.0,140.24,87.65
+safe_mode_recovery,Safe-Mode Recovery,169,2,eclipse,safe_eclipse,0.0,39.0,-39.0,139.55,87.22
+safe_mode_recovery,Safe-Mode Recovery,170,2,eclipse,safe_eclipse,0.0,39.0,-39.0,138.86,86.79
+safe_mode_recovery,Safe-Mode Recovery,171,2,eclipse,safe_eclipse,0.0,39.0,-39.0,138.17,86.35
+safe_mode_recovery,Safe-Mode Recovery,172,2,eclipse,safe_eclipse,0.0,39.0,-39.0,137.47,85.92
+safe_mode_recovery,Safe-Mode Recovery,173,2,eclipse,safe_eclipse,0.0,39.0,-39.0,136.78,85.49
+safe_mode_recovery,Safe-Mode Recovery,174,2,eclipse,safe_eclipse,0.0,39.0,-39.0,136.09,85.06
+safe_mode_recovery,Safe-Mode Recovery,175,2,eclipse,safe_eclipse,0.0,39.0,-39.0,135.40,84.63
+safe_mode_recovery,Safe-Mode Recovery,176,2,eclipse,safe_eclipse,0.0,39.0,-39.0,134.71,84.19
+safe_mode_recovery,Safe-Mode Recovery,177,2,eclipse,safe_eclipse,0.0,39.0,-39.0,134.02,83.76
+safe_mode_recovery,Safe-Mode Recovery,178,2,eclipse,safe_eclipse,0.0,39.0,-39.0,133.33,83.33
+safe_mode_recovery,Safe-Mode Recovery,179,2,eclipse,cold_monitoring,0.0,55.0,-55.0,132.35,82.72
+safe_mode_recovery,Safe-Mode Recovery,180,2,eclipse,cold_monitoring,0.0,55.0,-55.0,131.38,82.11
+safe_mode_recovery,Safe-Mode Recovery,181,2,eclipse,cold_monitoring,0.0,55.0,-55.0,130.40,81.50
+safe_mode_recovery,Safe-Mode Recovery,182,2,eclipse,cold_monitoring,0.0,55.0,-55.0,129.42,80.89
+safe_mode_recovery,Safe-Mode Recovery,183,2,eclipse,cold_monitoring,0.0,55.0,-55.0,128.45,80.28
+safe_mode_recovery,Safe-Mode Recovery,184,2,eclipse,cold_monitoring,0.0,55.0,-55.0,127.47,79.67
+safe_mode_recovery,Safe-Mode Recovery,185,2,eclipse,cold_monitoring,0.0,55.0,-55.0,126.50,79.06
+safe_mode_recovery,Safe-Mode Recovery,186,2,eclipse,cold_monitoring,0.0,55.0,-55.0,125.52,78.45
+safe_mode_recovery,Safe-Mode Recovery,187,2,eclipse,cold_monitoring,0.0,55.0,-55.0,124.55,77.84
+safe_mode_recovery,Safe-Mode Recovery,188,2,eclipse,cold_monitoring,0.0,55.0,-55.0,123.57,77.23
+safe_mode_recovery,Safe-Mode Recovery,189,2,eclipse,cold_monitoring,0.0,55.0,-55.0,122.60,76.62
+safe_mode_recovery,Safe-Mode Recovery,190,2,eclipse,cold_monitoring,0.0,55.0,-55.0,121.62,76.01
+safe_mode_recovery,Safe-Mode Recovery,191,2,eclipse,cold_monitoring,0.0,55.0,-55.0,120.65,75.41
+safe_mode_recovery,Safe-Mode Recovery,192,3,sunlight,safe_sunpoint,82.0,39.0,43.0,121.31,75.82
+safe_mode_recovery,Safe-Mode Recovery,193,3,sunlight,safe_sunpoint,82.0,39.0,43.0,121.97,76.23
+safe_mode_recovery,Safe-Mode Recovery,194,3,sunlight,safe_sunpoint,82.0,39.0,43.0,122.63,76.64
+safe_mode_recovery,Safe-Mode Recovery,195,3,sunlight,safe_sunpoint,82.0,39.0,43.0,123.29,77.05
+safe_mode_recovery,Safe-Mode Recovery,196,3,sunlight,safe_sunpoint,82.0,39.0,43.0,123.94,77.47
+safe_mode_recovery,Safe-Mode Recovery,197,3,sunlight,safe_sunpoint,82.0,39.0,43.0,124.60,77.88
+safe_mode_recovery,Safe-Mode Recovery,198,3,sunlight,safe_sunpoint,82.0,39.0,43.0,125.26,78.29
+safe_mode_recovery,Safe-Mode Recovery,199,3,sunlight,safe_sunpoint,82.0,39.0,43.0,125.92,78.70
+safe_mode_recovery,Safe-Mode Recovery,200,3,sunlight,safe_sunpoint,82.0,39.0,43.0,126.58,79.11
+safe_mode_recovery,Safe-Mode Recovery,201,3,sunlight,safe_sunpoint,82.0,39.0,43.0,127.24,79.53
+safe_mode_recovery,Safe-Mode Recovery,202,3,sunlight,safe_sunpoint,82.0,39.0,43.0,127.90,79.94
+safe_mode_recovery,Safe-Mode Recovery,203,3,sunlight,safe_sunpoint,82.0,39.0,43.0,128.56,80.35
+safe_mode_recovery,Safe-Mode Recovery,204,3,sunlight,safe_sunpoint,82.0,39.0,43.0,129.22,80.76
+safe_mode_recovery,Safe-Mode Recovery,205,3,sunlight,safe_sunpoint,82.0,39.0,43.0,129.88,81.17
+safe_mode_recovery,Safe-Mode Recovery,206,3,sunlight,safe_sunpoint,82.0,39.0,43.0,130.54,81.59
+safe_mode_recovery,Safe-Mode Recovery,207,3,sunlight,safe_sunpoint,82.0,39.0,43.0,131.20,82.00
+safe_mode_recovery,Safe-Mode Recovery,208,3,sunlight,safe_sunpoint,82.0,39.0,43.0,131.86,82.41
+safe_mode_recovery,Safe-Mode Recovery,209,3,sunlight,safe_sunpoint,82.0,39.0,43.0,132.52,82.82
+safe_mode_recovery,Safe-Mode Recovery,210,3,sunlight,recovery_checks,82.0,58.0,24.0,132.88,83.05
+safe_mode_recovery,Safe-Mode Recovery,211,3,sunlight,recovery_checks,82.0,58.0,24.0,133.25,83.28
+safe_mode_recovery,Safe-Mode Recovery,212,3,sunlight,recovery_checks,82.0,58.0,24.0,133.62,83.51
+safe_mode_recovery,Safe-Mode Recovery,213,3,sunlight,recovery_checks,82.0,58.0,24.0,133.99,83.74
+safe_mode_recovery,Safe-Mode Recovery,214,3,sunlight,recovery_checks,82.0,58.0,24.0,134.36,83.97
+safe_mode_recovery,Safe-Mode Recovery,215,3,sunlight,recovery_checks,82.0,58.0,24.0,134.72,84.20
+safe_mode_recovery,Safe-Mode Recovery,216,3,sunlight,recovery_checks,82.0,58.0,24.0,135.09,84.43
+safe_mode_recovery,Safe-Mode Recovery,217,3,sunlight,recovery_checks,82.0,58.0,24.0,135.46,84.66
+safe_mode_recovery,Safe-Mode Recovery,218,3,sunlight,recovery_checks,82.0,58.0,24.0,135.83,84.89
+safe_mode_recovery,Safe-Mode Recovery,219,3,sunlight,recovery_checks,82.0,58.0,24.0,136.20,85.12
+safe_mode_recovery,Safe-Mode Recovery,220,3,sunlight,recovery_checks,82.0,58.0,24.0,136.56,85.35
+safe_mode_recovery,Safe-Mode Recovery,221,3,sunlight,recovery_checks,82.0,58.0,24.0,136.93,85.58
+safe_mode_recovery,Safe-Mode Recovery,222,3,sunlight,low_rate_downlink,82.0,72.0,10.0,137.09,85.68
+safe_mode_recovery,Safe-Mode Recovery,223,3,sunlight,low_rate_downlink,82.0,72.0,10.0,137.24,85.77
+safe_mode_recovery,Safe-Mode Recovery,224,3,sunlight,low_rate_downlink,82.0,72.0,10.0,137.39,85.87
+safe_mode_recovery,Safe-Mode Recovery,225,3,sunlight,low_rate_downlink,82.0,72.0,10.0,137.55,85.97
+safe_mode_recovery,Safe-Mode Recovery,226,3,sunlight,low_rate_downlink,82.0,72.0,10.0,137.70,86.06
+safe_mode_recovery,Safe-Mode Recovery,227,3,sunlight,low_rate_downlink,82.0,72.0,10.0,137.85,86.16
+safe_mode_recovery,Safe-Mode Recovery,228,3,sunlight,low_rate_downlink,82.0,72.0,10.0,138.01,86.25
+safe_mode_recovery,Safe-Mode Recovery,229,3,sunlight,low_rate_downlink,82.0,72.0,10.0,138.16,86.35
+safe_mode_recovery,Safe-Mode Recovery,230,3,sunlight,low_rate_downlink,82.0,72.0,10.0,138.31,86.45
+safe_mode_recovery,Safe-Mode Recovery,231,3,sunlight,low_rate_downlink,82.0,72.0,10.0,138.47,86.54
+safe_mode_recovery,Safe-Mode Recovery,232,3,sunlight,low_rate_downlink,82.0,72.0,10.0,138.62,86.64
+safe_mode_recovery,Safe-Mode Recovery,233,3,sunlight,low_rate_downlink,82.0,72.0,10.0,138.77,86.73
+safe_mode_recovery,Safe-Mode Recovery,234,3,sunlight,low_rate_downlink,82.0,72.0,10.0,138.93,86.83
+safe_mode_recovery,Safe-Mode Recovery,235,3,sunlight,low_rate_downlink,82.0,72.0,10.0,139.08,86.92
+safe_mode_recovery,Safe-Mode Recovery,236,3,sunlight,low_rate_downlink,82.0,72.0,10.0,139.23,87.02
+safe_mode_recovery,Safe-Mode Recovery,237,3,sunlight,low_rate_downlink,82.0,72.0,10.0,139.39,87.12
+safe_mode_recovery,Safe-Mode Recovery,238,3,sunlight,low_rate_downlink,82.0,72.0,10.0,139.54,87.21
+safe_mode_recovery,Safe-Mode Recovery,239,3,sunlight,low_rate_downlink,82.0,72.0,10.0,139.69,87.31
+safe_mode_recovery,Safe-Mode Recovery,240,3,sunlight,low_rate_downlink,82.0,72.0,10.0,139.85,87.40
+safe_mode_recovery,Safe-Mode Recovery,241,3,sunlight,low_rate_downlink,82.0,72.0,10.0,140.00,87.50
+safe_mode_recovery,Safe-Mode Recovery,242,3,sunlight,low_rate_downlink,82.0,72.0,10.0,140.15,87.60
+safe_mode_recovery,Safe-Mode Recovery,243,3,sunlight,low_rate_downlink,82.0,72.0,10.0,140.31,87.69
+safe_mode_recovery,Safe-Mode Recovery,244,3,sunlight,low_rate_downlink,82.0,72.0,10.0,140.46,87.79
+safe_mode_recovery,Safe-Mode Recovery,245,3,sunlight,low_rate_downlink,82.0,72.0,10.0,140.61,87.88
+safe_mode_recovery,Safe-Mode Recovery,246,3,sunlight,low_rate_downlink,82.0,72.0,10.0,140.77,87.98
+safe_mode_recovery,Safe-Mode Recovery,247,3,sunlight,low_rate_downlink,82.0,72.0,10.0,140.92,88.07
+safe_mode_recovery,Safe-Mode Recovery,248,3,sunlight,low_rate_downlink,82.0,72.0,10.0,141.07,88.17
+safe_mode_recovery,Safe-Mode Recovery,249,3,sunlight,low_rate_downlink,82.0,72.0,10.0,141.23,88.27
+safe_mode_recovery,Safe-Mode Recovery,250,3,eclipse,safe_eclipse,0.0,39.0,-39.0,140.53,87.83
+safe_mode_recovery,Safe-Mode Recovery,251,3,eclipse,safe_eclipse,0.0,39.0,-39.0,139.84,87.40
+safe_mode_recovery,Safe-Mode Recovery,252,3,eclipse,safe_eclipse,0.0,39.0,-39.0,139.15,86.97
+safe_mode_recovery,Safe-Mode Recovery,253,3,eclipse,safe_eclipse,0.0,39.0,-39.0,138.46,86.54
+safe_mode_recovery,Safe-Mode Recovery,254,3,eclipse,safe_eclipse,0.0,39.0,-39.0,137.77,86.11
+safe_mode_recovery,Safe-Mode Recovery,255,3,eclipse,safe_eclipse,0.0,39.0,-39.0,137.08,85.67
+safe_mode_recovery,Safe-Mode Recovery,256,3,eclipse,safe_eclipse,0.0,39.0,-39.0,136.39,85.24
+safe_mode_recovery,Safe-Mode Recovery,257,3,eclipse,safe_eclipse,0.0,39.0,-39.0,135.69,84.81
+safe_mode_recovery,Safe-Mode Recovery,258,3,eclipse,safe_eclipse,0.0,39.0,-39.0,135.00,84.38
+safe_mode_recovery,Safe-Mode Recovery,259,3,eclipse,safe_eclipse,0.0,39.0,-39.0,134.31,83.94
+safe_mode_recovery,Safe-Mode Recovery,260,3,eclipse,safe_eclipse,0.0,39.0,-39.0,133.62,83.51
+safe_mode_recovery,Safe-Mode Recovery,261,3,eclipse,safe_eclipse,0.0,39.0,-39.0,132.93,83.08
+safe_mode_recovery,Safe-Mode Recovery,262,3,eclipse,safe_eclipse,0.0,39.0,-39.0,132.24,82.65
+safe_mode_recovery,Safe-Mode Recovery,263,3,eclipse,safe_eclipse,0.0,39.0,-39.0,131.54,82.22
+safe_mode_recovery,Safe-Mode Recovery,264,3,eclipse,safe_eclipse,0.0,39.0,-39.0,130.85,81.78
+safe_mode_recovery,Safe-Mode Recovery,265,3,eclipse,safe_eclipse,0.0,39.0,-39.0,130.16,81.35
+safe_mode_recovery,Safe-Mode Recovery,266,3,eclipse,safe_eclipse,0.0,39.0,-39.0,129.47,80.92
+safe_mode_recovery,Safe-Mode Recovery,267,3,eclipse,safe_eclipse,0.0,39.0,-39.0,128.78,80.49
+safe_mode_recovery,Safe-Mode Recovery,268,3,eclipse,safe_eclipse,0.0,39.0,-39.0,128.09,80.05
+safe_mode_recovery,Safe-Mode Recovery,269,3,eclipse,safe_eclipse,0.0,39.0,-39.0,127.40,79.62
+safe_mode_recovery,Safe-Mode Recovery,270,3,eclipse,safe_eclipse,0.0,39.0,-39.0,126.70,79.19
+safe_mode_recovery,Safe-Mode Recovery,271,3,eclipse,safe_eclipse,0.0,39.0,-39.0,126.01,78.76
+safe_mode_recovery,Safe-Mode Recovery,272,3,eclipse,safe_eclipse,0.0,39.0,-39.0,125.32,78.33
+safe_mode_recovery,Safe-Mode Recovery,273,3,eclipse,safe_eclipse,0.0,39.0,-39.0,124.63,77.89
+safe_mode_recovery,Safe-Mode Recovery,274,3,eclipse,safe_eclipse,0.0,39.0,-39.0,123.94,77.46
+safe_mode_recovery,Safe-Mode Recovery,275,3,eclipse,cold_monitoring,0.0,55.0,-55.0,122.96,76.85
+safe_mode_recovery,Safe-Mode Recovery,276,3,eclipse,cold_monitoring,0.0,55.0,-55.0,121.99,76.24
+safe_mode_recovery,Safe-Mode Recovery,277,3,eclipse,cold_monitoring,0.0,55.0,-55.0,121.01,75.63
+safe_mode_recovery,Safe-Mode Recovery,278,3,eclipse,cold_monitoring,0.0,55.0,-55.0,120.04,75.02
+safe_mode_recovery,Safe-Mode Recovery,279,3,eclipse,cold_monitoring,0.0,55.0,-55.0,119.06,74.41
+safe_mode_recovery,Safe-Mode Recovery,280,3,eclipse,cold_monitoring,0.0,55.0,-55.0,118.09,73.80
+safe_mode_recovery,Safe-Mode Recovery,281,3,eclipse,cold_monitoring,0.0,55.0,-55.0,117.11,73.20
+safe_mode_recovery,Safe-Mode Recovery,282,3,eclipse,cold_monitoring,0.0,55.0,-55.0,116.14,72.59
+safe_mode_recovery,Safe-Mode Recovery,283,3,eclipse,cold_monitoring,0.0,55.0,-55.0,115.16,71.98
+safe_mode_recovery,Safe-Mode Recovery,284,3,eclipse,cold_monitoring,0.0,55.0,-55.0,114.19,71.37
+safe_mode_recovery,Safe-Mode Recovery,285,3,eclipse,cold_monitoring,0.0,55.0,-55.0,113.21,70.76
+safe_mode_recovery,Safe-Mode Recovery,286,3,eclipse,cold_monitoring,0.0,55.0,-55.0,112.24,70.15
+safe_mode_recovery,Safe-Mode Recovery,287,3,eclipse,cold_monitoring,0.0,55.0,-55.0,111.26,69.54
+safe_mode_recovery,Safe-Mode Recovery,288,4,sunlight,safe_sunpoint,82.0,39.0,43.0,111.92,69.95
+safe_mode_recovery,Safe-Mode Recovery,289,4,sunlight,safe_sunpoint,82.0,39.0,43.0,112.58,70.36
+safe_mode_recovery,Safe-Mode Recovery,290,4,sunlight,safe_sunpoint,82.0,39.0,43.0,113.24,70.77
+safe_mode_recovery,Safe-Mode Recovery,291,4,sunlight,safe_sunpoint,82.0,39.0,43.0,113.90,71.19
+safe_mode_recovery,Safe-Mode Recovery,292,4,sunlight,safe_sunpoint,82.0,39.0,43.0,114.56,71.60
+safe_mode_recovery,Safe-Mode Recovery,293,4,sunlight,safe_sunpoint,82.0,39.0,43.0,115.22,72.01
+safe_mode_recovery,Safe-Mode Recovery,294,4,sunlight,safe_sunpoint,82.0,39.0,43.0,115.88,72.42
+safe_mode_recovery,Safe-Mode Recovery,295,4,sunlight,safe_sunpoint,82.0,39.0,43.0,116.54,72.83
+safe_mode_recovery,Safe-Mode Recovery,296,4,sunlight,safe_sunpoint,82.0,39.0,43.0,117.20,73.25
+safe_mode_recovery,Safe-Mode Recovery,297,4,sunlight,safe_sunpoint,82.0,39.0,43.0,117.85,73.66
+safe_mode_recovery,Safe-Mode Recovery,298,4,sunlight,safe_sunpoint,82.0,39.0,43.0,118.51,74.07
+safe_mode_recovery,Safe-Mode Recovery,299,4,sunlight,safe_sunpoint,82.0,39.0,43.0,119.17,74.48
+safe_mode_recovery,Safe-Mode Recovery,300,4,sunlight,safe_sunpoint,82.0,39.0,43.0,119.83,74.90
+safe_mode_recovery,Safe-Mode Recovery,301,4,sunlight,safe_sunpoint,82.0,39.0,43.0,120.49,75.31
+safe_mode_recovery,Safe-Mode Recovery,302,4,sunlight,safe_sunpoint,82.0,39.0,43.0,121.15,75.72
+safe_mode_recovery,Safe-Mode Recovery,303,4,sunlight,safe_sunpoint,82.0,39.0,43.0,121.81,76.13
+safe_mode_recovery,Safe-Mode Recovery,304,4,sunlight,safe_sunpoint,82.0,39.0,43.0,122.47,76.54
+safe_mode_recovery,Safe-Mode Recovery,305,4,sunlight,safe_sunpoint,82.0,39.0,43.0,123.13,76.96
+safe_mode_recovery,Safe-Mode Recovery,306,4,sunlight,recovery_checks,82.0,58.0,24.0,123.50,77.19
+safe_mode_recovery,Safe-Mode Recovery,307,4,sunlight,recovery_checks,82.0,58.0,24.0,123.87,77.42
+safe_mode_recovery,Safe-Mode Recovery,308,4,sunlight,recovery_checks,82.0,58.0,24.0,124.23,77.65
+safe_mode_recovery,Safe-Mode Recovery,309,4,sunlight,recovery_checks,82.0,58.0,24.0,124.60,77.88
+safe_mode_recovery,Safe-Mode Recovery,310,4,sunlight,recovery_checks,82.0,58.0,24.0,124.97,78.11
+safe_mode_recovery,Safe-Mode Recovery,311,4,sunlight,recovery_checks,82.0,58.0,24.0,125.34,78.34
+safe_mode_recovery,Safe-Mode Recovery,312,4,sunlight,recovery_checks,82.0,58.0,24.0,125.71,78.57
+safe_mode_recovery,Safe-Mode Recovery,313,4,sunlight,recovery_checks,82.0,58.0,24.0,126.07,78.80
+safe_mode_recovery,Safe-Mode Recovery,314,4,sunlight,recovery_checks,82.0,58.0,24.0,126.44,79.03
+safe_mode_recovery,Safe-Mode Recovery,315,4,sunlight,recovery_checks,82.0,58.0,24.0,126.81,79.26
+safe_mode_recovery,Safe-Mode Recovery,316,4,sunlight,recovery_checks,82.0,58.0,24.0,127.18,79.49
+safe_mode_recovery,Safe-Mode Recovery,317,4,sunlight,recovery_checks,82.0,58.0,24.0,127.55,79.72
+safe_mode_recovery,Safe-Mode Recovery,318,4,sunlight,low_rate_downlink,82.0,72.0,10.0,127.70,79.81
+safe_mode_recovery,Safe-Mode Recovery,319,4,sunlight,low_rate_downlink,82.0,72.0,10.0,127.85,79.91
+safe_mode_recovery,Safe-Mode Recovery,320,4,sunlight,low_rate_downlink,82.0,72.0,10.0,128.01,80.00
+safe_mode_recovery,Safe-Mode Recovery,321,4,sunlight,low_rate_downlink,82.0,72.0,10.0,128.16,80.10
+safe_mode_recovery,Safe-Mode Recovery,322,4,sunlight,low_rate_downlink,82.0,72.0,10.0,128.31,80.19
+safe_mode_recovery,Safe-Mode Recovery,323,4,sunlight,low_rate_downlink,82.0,72.0,10.0,128.47,80.29
+safe_mode_recovery,Safe-Mode Recovery,324,4,sunlight,low_rate_downlink,82.0,72.0,10.0,128.62,80.39
+safe_mode_recovery,Safe-Mode Recovery,325,4,sunlight,low_rate_downlink,82.0,72.0,10.0,128.77,80.48
+safe_mode_recovery,Safe-Mode Recovery,326,4,sunlight,low_rate_downlink,82.0,72.0,10.0,128.93,80.58
+safe_mode_recovery,Safe-Mode Recovery,327,4,sunlight,low_rate_downlink,82.0,72.0,10.0,129.08,80.67
+safe_mode_recovery,Safe-Mode Recovery,328,4,sunlight,low_rate_downlink,82.0,72.0,10.0,129.23,80.77
+safe_mode_recovery,Safe-Mode Recovery,329,4,sunlight,low_rate_downlink,82.0,72.0,10.0,129.39,80.87
+safe_mode_recovery,Safe-Mode Recovery,330,4,sunlight,low_rate_downlink,82.0,72.0,10.0,129.54,80.96
+safe_mode_recovery,Safe-Mode Recovery,331,4,sunlight,low_rate_downlink,82.0,72.0,10.0,129.69,81.06
+safe_mode_recovery,Safe-Mode Recovery,332,4,sunlight,low_rate_downlink,82.0,72.0,10.0,129.85,81.15
+safe_mode_recovery,Safe-Mode Recovery,333,4,sunlight,low_rate_downlink,82.0,72.0,10.0,130.00,81.25
+safe_mode_recovery,Safe-Mode Recovery,334,4,sunlight,low_rate_downlink,82.0,72.0,10.0,130.15,81.34
+safe_mode_recovery,Safe-Mode Recovery,335,4,sunlight,low_rate_downlink,82.0,72.0,10.0,130.31,81.44
+safe_mode_recovery,Safe-Mode Recovery,336,4,sunlight,low_rate_downlink,82.0,72.0,10.0,130.46,81.54
+safe_mode_recovery,Safe-Mode Recovery,337,4,sunlight,low_rate_downlink,82.0,72.0,10.0,130.61,81.63
+safe_mode_recovery,Safe-Mode Recovery,338,4,sunlight,low_rate_downlink,82.0,72.0,10.0,130.77,81.73
+safe_mode_recovery,Safe-Mode Recovery,339,4,sunlight,low_rate_downlink,82.0,72.0,10.0,130.92,81.82
+safe_mode_recovery,Safe-Mode Recovery,340,4,sunlight,low_rate_downlink,82.0,72.0,10.0,131.07,81.92
+safe_mode_recovery,Safe-Mode Recovery,341,4,sunlight,low_rate_downlink,82.0,72.0,10.0,131.23,82.02
+safe_mode_recovery,Safe-Mode Recovery,342,4,sunlight,low_rate_downlink,82.0,72.0,10.0,131.38,82.11
+safe_mode_recovery,Safe-Mode Recovery,343,4,sunlight,low_rate_downlink,82.0,72.0,10.0,131.53,82.21
+safe_mode_recovery,Safe-Mode Recovery,344,4,sunlight,low_rate_downlink,82.0,72.0,10.0,131.69,82.30
+safe_mode_recovery,Safe-Mode Recovery,345,4,sunlight,low_rate_downlink,82.0,72.0,10.0,131.84,82.40
+safe_mode_recovery,Safe-Mode Recovery,346,4,eclipse,safe_eclipse,0.0,39.0,-39.0,131.15,81.97
+safe_mode_recovery,Safe-Mode Recovery,347,4,eclipse,safe_eclipse,0.0,39.0,-39.0,130.46,81.53
+safe_mode_recovery,Safe-Mode Recovery,348,4,eclipse,safe_eclipse,0.0,39.0,-39.0,129.76,81.10
+safe_mode_recovery,Safe-Mode Recovery,349,4,eclipse,safe_eclipse,0.0,39.0,-39.0,129.07,80.67
+safe_mode_recovery,Safe-Mode Recovery,350,4,eclipse,safe_eclipse,0.0,39.0,-39.0,128.38,80.24
+safe_mode_recovery,Safe-Mode Recovery,351,4,eclipse,safe_eclipse,0.0,39.0,-39.0,127.69,79.81
+safe_mode_recovery,Safe-Mode Recovery,352,4,eclipse,safe_eclipse,0.0,39.0,-39.0,127.00,79.37
+safe_mode_recovery,Safe-Mode Recovery,353,4,eclipse,safe_eclipse,0.0,39.0,-39.0,126.31,78.94
+safe_mode_recovery,Safe-Mode Recovery,354,4,eclipse,safe_eclipse,0.0,39.0,-39.0,125.61,78.51
+safe_mode_recovery,Safe-Mode Recovery,355,4,eclipse,safe_eclipse,0.0,39.0,-39.0,124.92,78.08
+safe_mode_recovery,Safe-Mode Recovery,356,4,eclipse,safe_eclipse,0.0,39.0,-39.0,124.23,77.64
+safe_mode_recovery,Safe-Mode Recovery,357,4,eclipse,safe_eclipse,0.0,39.0,-39.0,123.54,77.21
+safe_mode_recovery,Safe-Mode Recovery,358,4,eclipse,safe_eclipse,0.0,39.0,-39.0,122.85,76.78
+safe_mode_recovery,Safe-Mode Recovery,359,4,eclipse,safe_eclipse,0.0,39.0,-39.0,122.16,76.35
+safe_mode_recovery,Safe-Mode Recovery,360,4,eclipse,safe_eclipse,0.0,39.0,-39.0,121.47,75.92
+safe_mode_recovery,Safe-Mode Recovery,361,4,eclipse,safe_eclipse,0.0,39.0,-39.0,120.77,75.48
+safe_mode_recovery,Safe-Mode Recovery,362,4,eclipse,safe_eclipse,0.0,39.0,-39.0,120.08,75.05
+safe_mode_recovery,Safe-Mode Recovery,363,4,eclipse,safe_eclipse,0.0,39.0,-39.0,119.39,74.62
+safe_mode_recovery,Safe-Mode Recovery,364,4,eclipse,safe_eclipse,0.0,39.0,-39.0,118.70,74.19
+safe_mode_recovery,Safe-Mode Recovery,365,4,eclipse,safe_eclipse,0.0,39.0,-39.0,118.01,73.76
+safe_mode_recovery,Safe-Mode Recovery,366,4,eclipse,safe_eclipse,0.0,39.0,-39.0,117.32,73.32
+safe_mode_recovery,Safe-Mode Recovery,367,4,eclipse,safe_eclipse,0.0,39.0,-39.0,116.63,72.89
+safe_mode_recovery,Safe-Mode Recovery,368,4,eclipse,safe_eclipse,0.0,39.0,-39.0,115.93,72.46
+safe_mode_recovery,Safe-Mode Recovery,369,4,eclipse,safe_eclipse,0.0,39.0,-39.0,115.24,72.03
+safe_mode_recovery,Safe-Mode Recovery,370,4,eclipse,safe_eclipse,0.0,39.0,-39.0,114.55,71.59
+safe_mode_recovery,Safe-Mode Recovery,371,4,eclipse,cold_monitoring,0.0,55.0,-55.0,113.58,70.98
+safe_mode_recovery,Safe-Mode Recovery,372,4,eclipse,cold_monitoring,0.0,55.0,-55.0,112.60,70.38
+safe_mode_recovery,Safe-Mode Recovery,373,4,eclipse,cold_monitoring,0.0,55.0,-55.0,111.63,69.77
+safe_mode_recovery,Safe-Mode Recovery,374,4,eclipse,cold_monitoring,0.0,55.0,-55.0,110.65,69.16
+safe_mode_recovery,Safe-Mode Recovery,375,4,eclipse,cold_monitoring,0.0,55.0,-55.0,109.68,68.55
+safe_mode_recovery,Safe-Mode Recovery,376,4,eclipse,cold_monitoring,0.0,55.0,-55.0,108.70,67.94
+safe_mode_recovery,Safe-Mode Recovery,377,4,eclipse,cold_monitoring,0.0,55.0,-55.0,107.72,67.33
+safe_mode_recovery,Safe-Mode Recovery,378,4,eclipse,cold_monitoring,0.0,55.0,-55.0,106.75,66.72
+safe_mode_recovery,Safe-Mode Recovery,379,4,eclipse,cold_monitoring,0.0,55.0,-55.0,105.77,66.11
+safe_mode_recovery,Safe-Mode Recovery,380,4,eclipse,cold_monitoring,0.0,55.0,-55.0,104.80,65.50
+safe_mode_recovery,Safe-Mode Recovery,381,4,eclipse,cold_monitoring,0.0,55.0,-55.0,103.82,64.89
+safe_mode_recovery,Safe-Mode Recovery,382,4,eclipse,cold_monitoring,0.0,55.0,-55.0,102.85,64.28
+safe_mode_recovery,Safe-Mode Recovery,383,4,eclipse,cold_monitoring,0.0,55.0,-55.0,101.87,63.67

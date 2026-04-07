@@ -1,0 +1,4 @@
+scenario_id,scenario_name,orbit_count,solar_input_w,minimum_soc_percent,final_soc_percent,minimum_margin_percent,generated_wh,load_wh,status
+payload_intensive,Payload Intensive Campaign,3,104.0,44.32,44.32,14.32,317.20,380.30,pass
+baseline_nominal,Baseline Nominal Imaging,3,92.0,53.52,53.52,23.52,280.60,327.70,pass
+safe_mode_recovery,Safe-Mode Recovery,4,82.0,63.67,63.67,33.67,317.07,340.27,pass

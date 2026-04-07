@@ -1,0 +1,2 @@
+scenario_id,scenario_name,time_min,orbit,phase,segment,soc_percent,margin_percent,net_power_w
+payload_intensive,Payload Intensive Campaign,286,3,eclipse,eclipse_quiet,44.88,14.88,-50.0
